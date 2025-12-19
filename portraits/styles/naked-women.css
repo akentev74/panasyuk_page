@@ -28,20 +28,20 @@
 .naked-women__hidden-img {
   z-index: 15;
   position: absolute;
-  max-width: 50vw;
-  top: -250px;
+  max-width: 38vw;
+  top: -100px;
   left: 0;
   display: none;
 }
 
 @media (max-width: 1440px) {
   .naked-women__hidden-img {
-    max-width: 720px;
-    top: 50px;
+    max-width: 37vw;
+    top: 1vw;
   }
 
   .naked-women__icon {
-    left: 60%;
+    left: 55%;
     top: 10%;
     width: 45px;
     height: 45px;
@@ -50,8 +50,8 @@
 
 @media (max-width: 992px) {
   .naked-women__hidden-img {
-    max-width: 590px;
-    top: -170px;
+    max-width: 47vw;
+    top: -14vw;
   }
   .naked-women__icon {
     left: 32%;
@@ -61,8 +61,8 @@
 
 @media (max-width: 768px) {
   .naked-women__hidden-img {
-    max-width: 430px;
-    top: -200px;
+    max-width: 55vw;
+    top: -23vw;
   }
   .naked-women__icon {
     left: 32%;

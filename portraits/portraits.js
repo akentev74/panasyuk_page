@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   function updateWidthOnScroll() {
     const scrollPosition = window.scrollY;
     const triggerOffset = 200; // На каком скролле начинать анимацию
-    const maxScroll = 500; // На каком скролле завершить анимацию
+    const maxScroll = 400; // На каком скролле завершить анимацию
 
     // Если скролл в пределах диапазона
     if (scrollPosition > triggerOffset && scrollPosition < maxScroll) {
@@ -195,7 +195,7 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         } else {
           // Плавная анимация при входе/выходе из секции
-          const scrollProgress = Math.min(Math.max((ratio - 0.2) / 0.6, 0), 1);
+          const scrollProgress = Math.min(Math.max((ratio - 0.8) / 0.6, 0), 1);
           const margin = scrollProgress * maxMargin;
           img2.style.marginTop = `${margin}px`;
         }

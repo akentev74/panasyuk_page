@@ -26,8 +26,20 @@
   cursor: pointer;
   fill: #bebebd4f;
   stroke: #bebebd4f;
+  filter: drop-shadow(0 0 47px rgba(95, 95, 95, 0.7));
 }
-
+.footer__circle-inner:hover {
+  cursor: pointer;
+  fill: #bebebd4f;
+  stroke: #bebebd4f;
+  filter: drop-shadow(0 0 47px rgba(95, 95, 95, 0.7));
+}
+.footer__circle:hover {
+  cursor: pointer;
+  fill: #bebebd4f;
+  stroke: #bebebd4f;
+  filter: drop-shadow(0 0 47px rgba(95, 95, 95, 0.7));
+}
 .footer__icon-text {
   z-index: 5;
   font-weight: 300;
@@ -36,4 +48,10 @@
   top: 50%;
   left: 50%;
   translate: -50% -50%;
+   font-family: 'Permian', serif;  
+  /* Или любой другой на ваш выбор:
+     font-family: 'Playfair Display', serif;
+     font-family: 'Cormorant', serif;
+     font-family: 'EB Garamond', serif;
+  */
 }

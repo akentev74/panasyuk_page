@@ -34,7 +34,7 @@
 
 .liza__img-black {
   object-fit: cover;
-  height: 53vw;
+  width: 100vw;
 }
 
 .liza__img-black-2 {
@@ -43,6 +43,9 @@
 }
 
 @media (max-width: 620px) {
+  .liza {
+    padding: 50px 0;
+  }
   .liza__wrapper {
     flex-wrap: wrap;
     gap: 50px;

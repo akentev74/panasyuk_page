@@ -11,6 +11,20 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- или -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- или -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="portraits/portraits.css" />
     <script src="portraits/portraits.js" defer></script>
   </head>
@@ -42,7 +56,7 @@
       </section>
       <section class="naked-women">
         <img
-          src="assets/img/portraits/portraits_3.webp"
+          src="assets/img/portraits/portraits_4.webp"
           class="naked-women__main-img"
           alt="photo naked women body by Elena Panasyuk"
         />
@@ -50,35 +64,12 @@
           <use href="assets/sprites.svg#plus-icon"></use>
         </svg>
         <img
-          src="assets/img/portraits/portraits_4.webp"
+          src="assets/img/portraits/portraits_3.webp"
           class="naked-women__hidden-img"
           alt="second photo naked women body by Elena Panasyuk"
         />
       </section>
-      <section
-        class="coupleInLove"
-        aria-label="photos of couple in love by Elena Panasyuk"
-      >
-        <div class="container_portraits">
-          <div class="coupleInLove__wrapper">
-            <img
-              src="assets/img/portraits/coupleInLove_1.webp"
-              class="coupleInLove__img-1"
-              alt="photo of couple in Love by Elena Panasyuk"
-            />
-            <img
-              src="assets/img/portraits/coupleInLove_2.webp"
-              class="coupleInLove__img-2"
-              alt="active-photo of couple in Love by Elena Panasyuk"
-            />
-            <img
-              src="assets/img/portraits/coupleInLove_3.webp"
-              class="coupleInLove__img-3"
-              alt="photo 3 of couple in Love by Elena Panasyuk"
-            />
-          </div>
-        </div>
-      </section>
+
       <section
         class="portraitsPhoto-cards"
         aria-label="block of photo by Elena Panasyuk"
@@ -264,6 +255,30 @@
               src="assets/img/portraits/bogdan_hidden.webp"
               class="portraitsPhoto-cards__card-img-hiddenFourth"
               alt="hidden-photo of Bogdan by Elena Panasyuk"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        class="coupleInLove"
+        aria-label="photos of couple in love by Elena Panasyuk"
+      >
+        <div class="container_portraits">
+          <div class="coupleInLove__wrapper">
+            <img
+              src="assets/img/portraits/coupleInLove_1.webp"
+              class="coupleInLove__img-1"
+              alt="photo of couple in Love by Elena Panasyuk"
+            />
+            <img
+              src="assets/img/portraits/coupleInLove_2.webp"
+              class="coupleInLove__img-2"
+              alt="active-photo of couple in Love by Elena Panasyuk"
+            />
+            <img
+              src="assets/img/portraits/coupleInLove_3.webp"
+              class="coupleInLove__img-3"
+              alt="photo 3 of couple in Love by Elena Panasyuk"
             />
           </div>
         </div>
@@ -480,12 +495,24 @@
           </div>
         </div>
       </section>
-      <div class="footer" aria-label="heart to link contacts">
+      <div class="footer" aria-label="link to contacts">
         <div class="container_portraits">
           <div class="footer__wrapper">
-            <a href="contacts.html" aria-label="link to contacts">
-              <svg class="footer__icon">
-                <use href="assets/sprites.svg#heart-icon"></use>
+            <a
+              href="contacts.html"
+              aria-label="link to contacts"
+              class="footer__link"
+            >
+              <svg class="footer__icon" viewBox="0 0 300 300">
+                <!-- Круг с эффектом распыления -->
+                <!-- <circle cx="150" cy="150" r="140"  /> -->
+                <!-- Внутренний круг для глубины -->
+                <circle
+                  cx="150"
+                  cy="150"
+                  r="120"
+                  
+                />
               </svg>
               <p class="footer__icon-text">ваша Панасюк</p>
             </a>
