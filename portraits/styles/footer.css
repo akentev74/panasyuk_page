@@ -42,13 +42,13 @@
 }
 .footer__icon-text {
   z-index: 5;
-  font-weight: 300;
+  font-weight: 500;
   font-size: 20px;
   position: absolute;
   top: 50%;
   left: 50%;
   translate: -50% -50%;
-   font-family: 'Permian', serif;  
+   /* font-family: 'Permian', serif;   */
   /* Или любой другой на ваш выбор:
      font-family: 'Playfair Display', serif;
      font-family: 'Cormorant', serif;
