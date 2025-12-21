@@ -33,6 +33,9 @@
 }
 
 @media (max-width: 992px) {
+  .sobaka {
+  padding: 50px 0;
+}
   .sobaka__img-interview {
     width: 75vw;
   }
@@ -42,6 +45,9 @@
   .sobaka__img {
     height: 60vw;
   }
+  .sobaka__wrapper {
+  padding: 50px 15px;
+}
 }
 
 @media (max-width: 620px) {

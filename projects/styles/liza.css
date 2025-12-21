@@ -50,6 +50,9 @@
     flex-wrap: wrap;
     gap: 50px;
   }
+  .liza__wrapper-black {
+    padding: 50px 0;
+  }
   .liza__img {
     object-fit: cover;
     width: 75vw;

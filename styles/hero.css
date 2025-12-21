@@ -71,7 +71,7 @@
 
 @media (max-width: 768px) {
   .hero {
-    padding: 150px 0;
+    padding: 50px 0;
   }
   .hero__content .beauty__text-ru {
     font-size: 29px;

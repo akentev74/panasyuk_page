@@ -57,7 +57,7 @@
   translate: 0 -50%; */
   /* left: 500px; */
   font-size: 2vw;
-  font-weight: 200;
+  font-weight: 300;
   letter-spacing: 0.4px;
 }
 
@@ -112,7 +112,7 @@
 
 @media (max-width: 656px) {
   .show {
-    padding: 150px 0 50px;
+    padding: 100px 0 50px;
   }
   .show__wrapper {
     height: auto;

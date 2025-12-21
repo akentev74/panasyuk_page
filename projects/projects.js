@@ -49,6 +49,9 @@ document.addEventListener("DOMContentLoaded", function () {
       modalImg.src = this.src;
       modalImg.alt = this.alt;
       document.body.style.overflow = "hidden";
+      
+      // Принудительный рефлоу для запуска анимации
+      modal.offsetHeight;
     });
   });
 
@@ -58,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   modal.addEventListener("click", function (e) {
-    if (e.target === modal) {
+    if (e.target === modal || e.target.classList.contains('artDecor-modal__overlay')) {
       closeModal();
     }
   });

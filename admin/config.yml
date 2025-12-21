@@ -1,0 +1,25 @@
+backend:
+  name: git-gateway
+  branch: main # или master, в зависимости от вашего репозитория
+
+media_folder: "images" # папка для загрузки изображений
+public_folder: "/images" # путь на сайте
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "index.html"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "body", label: "Body", widget: "markdown" }
+          
+  - name: "images"
+    label: "Images"
+    folder: "images"
+    create: true
+    fields:
+      - { name: "title", label: "Title", widget: "string" }
+      - { name: "image", label: "Image", widget: "image" }

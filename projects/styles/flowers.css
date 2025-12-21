@@ -30,6 +30,13 @@
   .flowers__img-big {
     width: 50vw;
   }
+  .flowers {
+    padding: 50px 0;
+  }
+
+  .flowers__wrapper {
+    padding: 0px 15px;
+  }
 }
 
 @media (max-width: 620px) {

@@ -15,7 +15,6 @@
   position: relative;
   cursor: pointer;
   transition: transform 0.3s ease;
-  /* width: 23vw; */
 }
 
 .artDecor__wrapper-img-1__firstImg {
@@ -91,7 +90,9 @@
 }
 
 .artDecor-modal__close {
-  margin-bottom: 572px;
+  position: absolute;
+  top: 20px;
+  right: 20px;
   background: none;
   border: none;
   color: white;
@@ -99,6 +100,12 @@
   cursor: pointer;
   z-index: 1002;
   pointer-events: auto;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Animation */
@@ -121,12 +128,6 @@
   }
   to {
     opacity: 1;
-  }
-}
-
-@media (max-width: 1890px) {
-  .artDecor-modal__close {
-    margin-bottom: 485px;
   }
 }
 
@@ -155,13 +156,21 @@
     width: 40vw;
     height: auto;
   }
-}
-
-@media (max-width: 485px) {
+  .artDecor {
+    padding: 50px 0;
+  }
+  
   .artDecor-modal__close {
-    position: absolute;
-    top: -27px;
-    right: -7vw;
-    margin-bottom: unset;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    width: 36px;
+    height: 36px;
+  }
+  
+  .artDecor-modal__content {
+    max-width: 95%;
+    max-height: 95%;
+    padding: 10px;
   }
 }

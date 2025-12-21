@@ -163,6 +163,10 @@
 }
 
 @media (max-width: 671px) {
+  .manifest {
+    padding: 50px 0;
+  }
+
   .manifest__wrapper {
     height: auto;
     flex-wrap: wrap;

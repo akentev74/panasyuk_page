@@ -232,75 +232,75 @@ document.addEventListener("DOMContentLoaded", () => {
   video.muted = true;
 });
 
-document.addEventListener("DOMContentLoaded", function () {
-  const section = document.querySelector(".seeing");
-  const img = document.querySelector(".seeing__img");
-  const text = document.querySelector(".seeing__inside-title");
+// document.addEventListener("DOMContentLoaded", function () {
+//   const section = document.querySelector(".seeing");
+//   const img = document.querySelector(".seeing__img");
+//   const text = document.querySelector(".seeing__inside-title");
 
-  // Настройки анимации (как в Readymag)
-  const settings = {
-    startPoint: 0.9, // Начинать анимацию при 20% видимости
-    endPoint: 1, // Заканчивать при 80% видимости
-    imgFrom: 0.4, // Начальная opacity изображения
-    imgTo: 1, // Конечная opacity изображения
-    textFrom: 0.7, // Начальная opacity текста
-    textTo: 0, // Конечная opacity текста
-  };
+//   // Настройки анимации (как в Readymag)
+//   const settings = {
+//     startPoint: 0.9, // Начинать анимацию при 20% видимости
+//     endPoint: 1, // Заканчивать при 80% видимости
+//     imgFrom: 0.4, // Начальная opacity изображения
+//     imgTo: 1, // Конечная opacity изображения
+//     textFrom: 0.7, // Начальная opacity текста
+//     textTo: 0, // Конечная opacity текста
+//   };
 
-  function getVisibilityRatio(el) {
-    const rect = el.getBoundingClientRect();
-    const viewportHeight = window.innerHeight;
-    const visibleHeight =
-      Math.min(rect.bottom, viewportHeight) - Math.max(rect.top, 0);
-    return Math.min(1, Math.max(0, visibleHeight / viewportHeight));
-  }
+//   function getVisibilityRatio(el) {
+//     const rect = el.getBoundingClientRect();
+//     const viewportHeight = window.innerHeight;
+//     const visibleHeight =
+//       Math.min(rect.bottom, viewportHeight) - Math.max(rect.top, 0);
+//     return Math.min(1, Math.max(0, visibleHeight / viewportHeight));
+//   }
 
-  function updateAnimations() {
-    const visibility = getVisibilityRatio(section);
+//   function updateAnimations() {
+//     const visibility = getVisibilityRatio(section);
 
-    // Рассчитываем прогресс анимации (0-1)
-    let progress;
-    if (visibility < settings.startPoint) {
-      progress = 0;
-    } else if (visibility > settings.endPoint) {
-      progress = 1;
-    } else {
-      progress =
-        (visibility - settings.startPoint) /
-        (settings.endPoint - settings.startPoint);
-    }
+//     // Рассчитываем прогресс анимации (0-1)
+//     let progress;
+//     if (visibility < settings.startPoint) {
+//       progress = 0;
+//     } else if (visibility > settings.endPoint) {
+//       progress = 1;
+//     } else {
+//       progress =
+//         (visibility - settings.startPoint) /
+//         (settings.endPoint - settings.startPoint);
+//     }
 
-    // Применяем анимацию с easing-функцией для плавности
-    const easedProgress = Math.pow(progress, 1.5); // Нелинейное изменение
+//     // Применяем анимацию с easing-функцией для плавности
+//     const easedProgress = Math.pow(progress, 1.5); // Нелинейное изменение
 
-    // Анимация изображения
-    img.style.opacity = (
-      settings.imgFrom +
-      (settings.imgTo - settings.imgFrom) * easedProgress
-    ).toFixed(3);
+//     // Анимация изображения
+//     img.style.opacity = (
+//       settings.imgFrom +
+//       (settings.imgTo - settings.imgFrom) * easedProgress
+//     ).toFixed(3);
 
-    // Анимация текста
-    text.style.opacity = (
-      settings.textFrom +
-      (settings.textTo - settings.textFrom) * easedProgress
-    ).toFixed(3);
-  }
+//     // Анимация текста
+//     text.style.opacity = (
+//       settings.textFrom +
+//       (settings.textTo - settings.textFrom) * easedProgress
+//     ).toFixed(3);
+//   }
 
-  // Оптимизированный обработчик скролла
-  let ticking = false;
-  window.addEventListener("scroll", function () {
-    if (!ticking) {
-      requestAnimationFrame(function () {
-        updateAnimations();
-        ticking = false;
-      });
-      ticking = true;
-    }
-  });
+//   // Оптимизированный обработчик скролла
+//   let ticking = false;
+//   window.addEventListener("scroll", function () {
+//     if (!ticking) {
+//       requestAnimationFrame(function () {
+//         updateAnimations();
+//         ticking = false;
+//       });
+//       ticking = true;
+//     }
+//   });
 
-  window.addEventListener("resize", updateAnimations);
-  updateAnimations(); // Инициализация
-});
+//   window.addEventListener("resize", updateAnimations);
+//   updateAnimations(); // Инициализация
+// });
 
 document.addEventListener("DOMContentLoaded", function () {
   const menuButton = document.querySelector(".wrapper-menu");

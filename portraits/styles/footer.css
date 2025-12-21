@@ -1,6 +1,6 @@
 .footer {
   height: auto;
-  padding: 100px 15px;
+  padding: 3px 15px;
   position: relative;
 }
 
@@ -20,6 +20,7 @@
   fill: #bebebd;
   stroke: #bebebd;
   filter: drop-shadow(0 0 47px rgba(95, 95, 95, 0.7));
+  margin: 47px 47px;
 }
 
 .footer__icon:hover {
@@ -48,7 +49,9 @@
   top: 50%;
   left: 50%;
   translate: -50% -50%;
-   /* font-family: 'Permian', serif;   */
+  font-family: "Manrope", sans-serif;
+  font-style: italic;
+  
   /* Или любой другой на ваш выбор:
      font-family: 'Playfair Display', serif;
      font-family: 'Cormorant', serif;

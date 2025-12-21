@@ -32,14 +32,14 @@
   margin: 0 auto;
   max-width: 542px;
   text-align: end;
-  font-weight: 200;
+  font-weight: 300;
   font-feature-settings: "frac";
   letter-spacing: 0.5px;
   font-size: 75px;
 }
 
 .beauty__text-en {
-  font-weight: 200;
+  font-weight: 300;
   letter-spacing: 0.5px;
   font-feature-settings: "frac";
   font-size: 28px;
@@ -56,6 +56,12 @@
     padding: 150px 0;
   }
 }
+@media (max-width: 620px) {
+  .beauty__text-ru {
+    font-size: 50px;
+  }
+}
+
 @media (max-width: 576px) {
   .beauty {
     padding: 50px 0;
