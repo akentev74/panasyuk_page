@@ -20,6 +20,7 @@
 
 .seeing__inside-title {
   position: absolute;
+  text-align: center;
   width: 70vh;
   top: 50%;
   left: 50%;
