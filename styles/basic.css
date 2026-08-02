@@ -71,11 +71,61 @@ body::selection {
   color: var(--c-grey-hover);
 }
 
-.create_dev {
-  font-size: 12px;
-  display: flex;
-  justify-content: end;
-  padding: 10px 30px;
+button.wrapper-menu {
+  appearance: none;
+  -webkit-appearance: none;
+
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+
+  background: transparent;
+  box-shadow: none;
+
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.wrapper-menu:hover,
+button.wrapper-menu:active,
+button.wrapper-menu:focus {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  outline: none;
+}
+
+/* Выделение только при навигации клавиатурой */
+button.wrapper-menu:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 5px;
+}
+
+button.wrapper-menu::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+body.is-scroll-locked {
+  overflow: hidden;
+}
+
+.wrapper-menu {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.wrapper-menu:focus-visible,
+.menu-close:focus-visible,
+.menu-link:focus-visible,
+.menu-link__portfolio:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 6px;
 }
 
 @media (max-width: 1440px) {

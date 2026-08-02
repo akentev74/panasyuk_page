@@ -1,4 +1,5 @@
-@import url(../contacts/contacts.css);
+@import url("../styles/base.css");
+@import url("../styles/main__video.css");
 @import url(styles/header-projects.css);
 @import url(styles/artDecor.css);
 @import url(styles/sobaka.css);

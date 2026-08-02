@@ -7,7 +7,7 @@
   justify-content: end;
 }
 
-.header__logo {
+/* .header__logo {
   width: fit-content;
   text-align: end;
   padding: 50px 15px 60px;
@@ -22,7 +22,7 @@
 
 .header__logo:hover {
   color: var(--c-black-hover);
-}
+} */
 
 .first-section {
   padding: 50px 15px;

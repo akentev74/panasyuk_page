@@ -1,4 +1,5 @@
-@import url(../projects/projects.css);
+@import url("../styles/base.css");
+@import url("../projects/styles/header-projects.css");
 @import url(styles/old.css);
 @import url(styles/dagestan.css);
 @import url(styles/laCoruna.css);

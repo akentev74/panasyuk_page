@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,9 +13,18 @@
     />
     <link rel="stylesheet" href="index.css" />
     <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/common.js"></script>
   </head>
   <body>
-    <section class="menu-modal" aria-hidden="true" aria-label="mobile-menu">
+    <section
+      id="site-menu"
+      class="menu-modal"
+      data-menu-modal
+      aria-hidden="true"
+      aria-label="Навигация по сайту"
+      role="dialog"
+      aria-modal="true"
+    >
       <div class="menu-container" aria-hidden="true">
         <nav class="menu-nav">
           <ul class="menu-list">
@@ -38,7 +47,12 @@
           </ul>
         </nav>
       </div>
-      <button class="menu-close" aria-label="Close menu">
+      <button
+        class="menu-close"
+        type="button"
+        data-menu-close
+        aria-label="Close menu"
+      >
         <svg width="24" height="24" class="menu-close__icon">
           <use
             href="assets/sprites.svg#close-icon"
@@ -74,12 +88,19 @@
       </div>
     </section>
     <main>
-      <div class="wrapper-menu" aria-label="menu-burger link">
-        <svg class="burger-menu">
+      <button
+        class="wrapper-menu"
+        type="button"
+        data-menu-open
+        aria-controls="site-menu"
+        aria-expanded="false"
+      >
+        <svg class="burger-menu" aria-hidden="true">
           <use href="assets/sprites.svg#burger-icon"></use>
         </svg>
-        <a href="#" class="title-menu">menu</a>
-      </div>
+
+        <span class="title-menu">menu</span>
+      </button>
 
       <section class="first-main" aria-label="first-main section">
         <div class="container">

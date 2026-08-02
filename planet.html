@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,9 +13,18 @@
     />
     <link rel="stylesheet" href="planet/planet.css" />
     <script src="planet/planet.js" defer></script>
+    <script type="module" src="scripts/common.js"></script>
   </head>
   <body>
-    <section class="menu-modal" aria-hidden="true" aria-label="mobile-menu">
+    <section
+      id="site-menu"
+      class="menu-modal"
+      data-menu-modal
+      aria-hidden="true"
+      aria-label="Навигация по сайту"
+      role="dialog"
+      aria-modal="true"
+    >
       <div class="menu-container" aria-hidden="true">
         <nav class="menu-nav">
           <ul class="menu-list">
@@ -38,7 +47,12 @@
           </ul>
         </nav>
       </div>
-      <button class="menu-close" aria-label="Close menu">
+      <button
+        class="menu-close"
+        type="button"
+        data-menu-close
+        aria-label="Close menu"
+      >
         <svg width="24" height="24" class="menu-close__icon">
           <use
             href="assets/sprites.svg#close-icon"
@@ -76,18 +90,23 @@
       <header class="header-projects" aria-label="header of projects-page">
         <div class="container-projects">
           <div class="header-projects__wrapper">
-            <div class="wrapper-menu" aria-label="menu-burger link">
-              <svg class="burger-menu burger-planet">
+            <button
+              class="wrapper-menu"
+              type="button"
+              data-menu-open
+              aria-controls="site-menu"
+              aria-expanded="false"
+            >
+              <svg class="burger-menu" aria-hidden="true">
                 <use href="assets/sprites.svg#burger-icon"></use>
               </svg>
-              <a href="#" class="title-menu header-projects__title-menu"
-                >menu</a
-              >
-            </div>
+
+              <span class="title-menu">menu</span>
+            </button>
             <a
               href="index.html"
               class="header-projects__link-logo"
-              ara-label="link to main page"
+              aria-label="link to main page"
               ><h2 class="header__logo header-projects__logo">
                 elena panasyuk
               </h2></a
@@ -356,7 +375,7 @@
       </section>
     </main>
     <div class="footer" aria-label="heart to link contacts">
-      <div class="container_portraits">
+      <div class="footer__container">
         <div class="footer__wrapper">
           <a href="contacts.html" aria-label="link to contacts">
             <svg class="footer__icon">

@@ -1,39 +1,39 @@
-document.addEventListener("DOMContentLoaded", function () {
-  const menuButton = document.querySelector(".wrapper-menu");
-  const menuModal = document.querySelector(".menu-modal");
-  const menuClose = document.querySelector(".menu-close");
-  document
-    .querySelector(".menu-container")
-    .setAttribute("aria-hidden", "false");
+// document.addEventListener("DOMContentLoaded", function () {
+//   const menuButton = document.querySelector(".wrapper-menu");
+//   const menuModal = document.querySelector(".menu-modal");
+//   const menuClose = document.querySelector(".menu-close");
+//   document
+//     .querySelector(".menu-container")
+//     .setAttribute("aria-hidden", "false");
 
-  menuButton.addEventListener("click", function (e) {
-    e.preventDefault();
-    menuModal.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
-  });
+//   menuButton.addEventListener("click", function (e) {
+//     e.preventDefault();
+//     menuModal.setAttribute("aria-hidden", "false");
+//     document.body.style.overflow = "hidden";
+//   });
 
-  menuClose.addEventListener("click", function () {
-    menuModal.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-  });
+//   menuClose.addEventListener("click", function () {
+//     menuModal.setAttribute("aria-hidden", "true");
+//     document.body.style.overflow = "";
+//   });
 
-  menuModal.addEventListener("click", function (e) {
-    if (e.target === menuModal) {
-      menuModal.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    }
-  });
+//   menuModal.addEventListener("click", function (e) {
+//     if (e.target === menuModal) {
+//       menuModal.setAttribute("aria-hidden", "true");
+//       document.body.style.overflow = "";
+//     }
+//   });
 
-  document.addEventListener("keydown", function (e) {
-    if (
-      e.key === "Escape" &&
-      menuModal.getAttribute("aria-hidden") === "false"
-    ) {
-      menuModal.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-    }
-  });
-});
+//   document.addEventListener("keydown", function (e) {
+//     if (
+//       e.key === "Escape" &&
+//       menuModal.getAttribute("aria-hidden") === "false"
+//     ) {
+//       menuModal.setAttribute("aria-hidden", "true");
+//       document.body.style.overflow = "";
+//     }
+//   });
+// });
 
 document.addEventListener("DOMContentLoaded", function () {
   const images = document.querySelectorAll(".artDecor__img");
