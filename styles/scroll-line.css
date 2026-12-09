@@ -1,0 +1,41 @@
+.scroll-story {
+  position: relative;
+  isolation: isolate;
+}
+
+.scroll-ink {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.scroll-ink.is-ready {
+  visibility: visible;
+}
+
+.scroll-ink__path {
+  fill: none;
+
+  stroke: #96918b;
+  stroke-width: 2.2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  opacity: 0.75;
+
+  vector-effect: non-scaling-stroke;
+}
+
+@media (max-width: 768px) {
+  .scroll-ink__path {
+    stroke-width: 1.5px;
+    opacity: 0.55;
+  }
+}

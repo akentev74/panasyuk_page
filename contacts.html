@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,14 +8,23 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="contacts/contacts.css" />
+    <script type="module" src="scripts/common.js"></script>
     <script src="contacts/contacts.js" defer></script>
   </head>
   <body>
-    <section class="menu-modal" aria-hidden="true" aria-label="mobile-menu">
+    <section
+      id="site-menu"
+      class="menu-modal"
+      data-menu-modal
+      aria-hidden="true"
+      aria-label="Навигация по сайту"
+      role="dialog"
+      aria-modal="true"
+    >
       <div class="menu-container" aria-hidden="true">
         <nav class="menu-nav">
           <ul class="menu-list">
@@ -38,7 +47,12 @@
           </ul>
         </nav>
       </div>
-      <button class="menu-close" aria-label="Close menu">
+      <button
+        class="menu-close"
+        type="button"
+        data-menu-close
+        aria-label="Close menu"
+      >
         <svg width="24" height="24" class="menu-close__icon">
           <use
             href="assets/sprites.svg#close-icon"
@@ -73,15 +87,20 @@
       </div>
     </section>
     <main>
-      <div
+      <button
+        type="button"
         class="wrapper-menu wrapper-menu_contacts"
-        aria-label="menu-burger link"
+        data-menu-open
+        aria-controls="site-menu"
+        aria-expanded="false"
+        aria-label="Open menu"
       >
-        <svg class="burger-menu">
+        <svg class="burger-menu" aria-hidden="true">
           <use href="assets/sprites.svg#burger-icon"></use>
         </svg>
-        <a href="#" class="title-menu title-menu_contacts">menu</a>
-      </div>
+
+        <span class="title-menu title-menu_contacts"> menu </span>
+      </button>
       <section class="contacts-section">
         <div class="contacts-section__left">
           <img

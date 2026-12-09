@@ -5,4 +5,26 @@
   --c-black: #000;
   --c-black-hover: #2c2c2c;
   --fade-opacity: 0;
+  /* Typography */
+
+  --font-heading: "Jost", sans-serif;
+  --font-body: "Helvetica", "Arial", sans-serif;
+  --font-navigation: var(--font-heading);
+  --font-signature: var(--font-heading);
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  --letter-spacing-heading: 0.02em;
+
+  --line-height-heading: 1.1;
+  --line-height-body: 1.5;
+
+  --font-size-body: 16px;
+  --font-size-caption: 14px;
+
+  --font-size-logo: clamp(30px, 3.5vw, 46px);
+  --font-size-heading: clamp(24px, 3vw, 38px);
+  --font-size-subheading: clamp(20px, 2vw, 26px);
 }

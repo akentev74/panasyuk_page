@@ -57,8 +57,6 @@
   color: white;
   text-shadow: rgb(255, 255, 255) 10.6772px 2.14723px 48px;
   font-size: 3vw;
-  /* font-family: "Poppins", sans-serif; */
-  font-weight: 300;
   text-decoration: none;
   display: block;
   margin: 20px 0;
@@ -76,8 +74,6 @@
 
 .menu-link__portfolio {
   color: var(--c-light-grey);
-  /* font-family: "Poppins", sans-serif; */
-  font-weight: 300;
   font-size: 2vw;
 }
 
@@ -97,7 +93,6 @@
   align-items: center;
   gap: 10px;
   font-size: 20px;
-  font-family: "Montserrat", sans-serif;
 }
 
 .menu-close__icon {

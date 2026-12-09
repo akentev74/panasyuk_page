@@ -1,0 +1,140 @@
+/* Base typography */
+
+body {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+  font-style: normal;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: var(--line-height-heading);
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* Navigation */
+
+.title-menu,
+.menu-link,
+.menu-link__portfolio,
+.menu-modal__main-link,
+.menu-close,
+.portfolio__link,
+.first-main__all-work-link,
+.language-switch button {
+  font-family: var(--font-navigation);
+  font-weight: var(--font-weight-light);
+  font-style: normal;
+  letter-spacing: var(--letter-spacing-heading);
+}
+
+/* Artistic texts */
+
+.beauty__text-ru,
+.beauty__text-en {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+  font-style: normal;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: var(--line-height-heading);
+}
+
+/* Logo */
+
+.first-main__logo,
+.header__logo {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+  font-style: normal;
+  letter-spacing: var(--letter-spacing-heading);
+}
+
+/* Portfolio */
+
+.portfolio__title {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+  letter-spacing: var(--letter-spacing-heading);
+}
+
+/* Author's signature */
+
+.seeing__title,
+.seeing__inside-title,
+.footer__icon-text {
+  font-family: var(--font-signature);
+  font-weight: var(--font-weight-light);
+  font-style: italic;
+  letter-spacing: var(--letter-spacing-heading);
+}
+
+/* Long text */
+
+.text-body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-light);
+  line-height: var(--line-height-body);
+  letter-spacing: normal;
+}
+
+/* Developer signature */
+
+.create_dev {
+  font-family: var(--font-body);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-light);
+  line-height: var(--line-height-body);
+}
+
+/* Biography and project descriptions */
+
+.bio__wrapper-main__text__1-block,
+.kidIt__text {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-light);
+  letter-spacing: normal;
+}
+
+/* Biography line height */
+
+.bio__wrapper-main__text__1-block {
+  line-height: var(--line-height-body);
+}
+
+/* Page and project titles */
+
+.first-section__wrapper-title,
+.contacts-section__left-title,
+.artDecor__title {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+  font-style: normal;
+  letter-spacing: var(--letter-spacing-heading);
+  line-height: var(--line-height-heading);
+}
+
+/* Contact information */
+
+.contacts-section__right-information {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-light);
+}
+
+/* Legacy language button */
+
+.bio__btn-en {
+  font-family: var(--font-navigation);
+  font-weight: var(--font-weight-light);
+  letter-spacing: var(--letter-spacing-heading);
+}

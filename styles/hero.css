@@ -13,17 +13,6 @@
   column-gap: 50px;
 }
 
-.hero__content {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.hero__content .beauty__text-en {
-  font-size: 33px;
-  text-align: end;
-}
-
 .hero__content .beauty__text-ru {
   font-size: 30px;
   opacity: 0;
@@ -92,7 +81,10 @@
     display: none;
   }
   .hero__img {
+    width: 100%;
     max-width: 375px;
+    height: auto;
+    box-sizing: border-box;
   }
   .hero__content {
     align-items: center;
@@ -114,17 +106,6 @@
     display: block;
     align-self: initial;
   }
-  .hero__img-link::after {
-    opacity: 0.5;
-    font-size: 19px;
-    margin: 20px auto 0;
-    display: block;
-    content: "Hi, my name is Elena Panasyuk, and I'm damn good at portraits.";
-  }
-
-  .hero__img-link:hover::after {
-    opacity: 1;
-  }
 }
 
 @media (max-width: 394px) {
@@ -132,11 +113,7 @@
     max-width: 342px;
     font-size: 17px;
   }
-  .hero__img-link::after {
-    max-width: 304px;
-    font-size: 17px;
-    text-align: center;
-  }
+
   .hero__img {
     padding: 0 10px;
   }

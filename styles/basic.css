@@ -9,8 +9,6 @@ html {
 body {
   margin: 0;
   padding: 0;
-  font-family: "Jost", sans-serif;
-  /* font-family: "Inter", sans-serif; */
 }
 
 .project-main {
@@ -49,7 +47,6 @@ body::selection {
 
 .title-menu {
   font-size: 42px;
-  font-weight: 400;
   flex-shrink: 0;
   color: var(--c-light-grey);
 }
@@ -182,5 +179,20 @@ body.is-scroll-locked {
   .wrapper-menu {
     left: 10px;
     top: 43px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }

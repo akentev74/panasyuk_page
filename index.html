@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,7 +12,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="index.css" />
-    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/pages/home.js"></script>
     <script type="module" src="scripts/common.js"></script>
   </head>
   <body>
@@ -115,158 +115,156 @@
           </div>
         </div>
       </section>
-      <section class="beauty" aria-label="text about beauty section">
-        <div class="container">
-          <div class="beauty__wrapper">
-            <h2 class="beauty__text-ru" aria-label="message of Panasyuk">
-              Красота - это не только про внешнее.
-            </h2>
-            <img
-              src="assets/img/main/Kologriviy.webp"
-              class="beauty__img"
-              alt="actor Nikita Kologriviy by Elena Panasyuk"
-            />
-            <h3 class="beauty__text-en">Beauty is not just about appearance</h3>
-          </div>
-        </div>
-      </section>
-      <section class="manifest" aria-label="I manifest section">
-        <div class="container">
-          <div class="manifest__wrapper">
-            <div class="manifest__content">
-              <h2 class="beauty__text-ru">
-                Я проявляю истинное начало человека, красоту его природы, где
-                есть место и светлому, и темному.
+      <div class="scroll-story">
+        <svg class="scroll-ink" aria-hidden="true" focusable="false">
+          <path class="scroll-ink__path"></path>
+        </svg>
+        <section class="beauty" aria-label="text about beauty section">
+          <div class="container">
+            <div class="beauty__wrapper">
+              <h2 class="beauty__text-ru" data-i18n="home.beauty">
+                Красота — это не только про внешнее.
               </h2>
-              <h3 class="beauty__text-en">
-                I manifest the essence of beautiful human nature, where is both
-                of light and dark sides.
-              </h3>
+              <img
+                src="assets/img/main/Kologriviy.webp"
+                class="beauty__img"
+                alt="actor Nikita Kologriviy by Elena Panasyuk"
+              />
             </div>
+          </div>
+        </section>
+        <section class="manifest" aria-label="I manifest section">
+          <div class="container">
+            <div class="manifest__wrapper">
+              <div class="manifest__content">
+                <h2 class="beauty__text-ru" data-i18n="home.manifest">
+                  Я проявляю истинное начало человека, красоту его природы, где
+                  есть место и светлому, и темному.
+                </h2>
+              </div>
+              <div
+                class="manifest__photo"
+                aria-label="image with white text"
+              ></div>
+            </div>
+          </div>
+        </section>
+        <section class="show" aria-label="we always show section">
+          <div class="container">
+            <div class="show__wrapper">
+              <img
+                src="assets/img/main/show.webp"
+                alt="photo by Elena Panasyuk"
+                class="show__img"
+              />
+              <div class="show__content" aria-label="text of section show">
+                <h2 class="beauty__text-ru">
+                  <span data-i18n="home.show">
+                    Первое мы транслируем в мир, а второе зачастую аккуратно
+                    прячем даже от самых пытливых глаз.
+                  </span>
+                  <br />
+                  <span data-i18n="home.show.end">но не от моих :)</span>
+                </h2>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="hero" aria-label="Panasyuk hero section">
+          <div class="hero__wrapper">
+            <div class="hero__content" aria-label="text about hero">
+              <h2 class="beauty__text-ru" data-i18n="home.hero">
+                Привет, меня зовут Елена Панасюк, и я чертовски хороша в
+                портретах.
+              </h2>
+              <div class="hero__wrapper-right_arrow">
+                <a
+                  href="about.html"
+                  aria-label="link for contact with photograph"
+                >
+                  <svg class="hero__right-arrow-svg" width="45" height="45">
+                    <use
+                      href="assets/sprites.svg#right-arrow72-icon"
+                      width="100%"
+                      height="100%"
+                    ></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <a
+              href="about.html"
+              class="hero__img-link"
+              aria-label="link for contact with photograph"
+              ><img
+                src="assets/img/main/hero_2.webp"
+                class="hero__img"
+                alt="portrait Elena Panasyuk"
+            /></a>
+          </div>
+        </section>
+        <section class="portfolio" aria-label="portfolio section">
+          <div class="container">
             <div
-              class="manifest__photo"
-              aria-label="image with white text"
-            ></div>
-          </div>
-        </div>
-      </section>
-      <section class="show" aria-label="we always show section">
-        <div class="container">
-          <div class="show__wrapper">
-            <img
-              src="assets/img/main/show.webp"
-              alt="photo by Elena Panasyuk"
-              class="show__img"
-            />
-            <div class="show__content" aria-label="text of section show">
-              <h2 class="beauty__text-en">
-                we always show the first to the world, and often carefully hide
-                the second even from the most inquisitive eyes.<br />but not
-                from mine :)
-              </h2>
-              <h2 class="beauty__text-ru">
-                Первое мы транслируем в мир, а второе зачастую аккуратно прячем
-                даже от самых пытливых глаз.<br />но не от моих :)
-              </h2>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="hero" aria-label="Panasyuk hero section">
-        <div class="hero__wrapper">
-          <div class="hero__content" aria-label="text about hero">
-            <h2 class="beauty__text-en">
-              Hi, my name is Elena Panasyuk, and I'm damn good at portraits.
-            </h2>
-            <h2 class="beauty__text-ru">
-              Привет, меня зовут Елена Панасюк, и я чертовски хороша в
-              портретах.
-            </h2>
-            <div class="hero__wrapper-right_arrow">
-              <a
-                href="about.html"
-                aria-label="link for contact with photograph"
-              >
-                <svg class="hero__right-arrow-svg" width="45" height="45">
-                  <use
-                    href="assets/sprites.svg#right-arrow72-icon"
-                    width="100%"
-                    height="100%"
-                  ></use>
-                </svg>
-              </a>
-            </div>
-          </div>
-          <a
-            href="about.html"
-            class="hero__img-link"
-            aria-label="link for contact with photograph"
-            ><img
-              src="assets/img/main/hero_2.webp"
-              class="hero__img"
-              alt="portrait Elena Panasyuk"
-          /></a>
-        </div>
-      </section>
-      <section class="portfolio" aria-label="portfolio section">
-        <div class="container">
-          <div
-            class="portfolio__background"
-            id="main__portfolio"
-            aria-label="portfolio block with background"
-          >
-            <p class="portfolio__title">portfolio</p>
-            <div class="portfolio__main-wrapper">
-              <div
-                class="portfolio__ellipse portfolio__ellipse-projects"
-                aria-label="ellipse-link projects"
-              >
-                <a href="projects.html" class="portfolio__link">projects</a>
-              </div>
-              <div
-                class="portfolio__ellipse portfolio__ellipse-portraits"
-                aria-label="ellipse-link portraits"
-              >
-                <a href="portraits.html" class="portfolio__link">portraits</a>
-              </div>
-              <div
-                class="portfolio__ellipse portfolio__ellipse-portraits"
-                aria-label="ellipse-link planet"
-              >
-                <a href="planet.html" class="portfolio__link">planet</a>
+              class="portfolio__background"
+              id="main__portfolio"
+              aria-label="portfolio block with background"
+            >
+              <p class="portfolio__title">portfolio</p>
+              <div class="portfolio__main-wrapper">
+                <div
+                  class="portfolio__ellipse portfolio__ellipse-projects"
+                  aria-label="ellipse-link projects"
+                >
+                  <a href="projects.html" class="portfolio__link">projects</a>
+                </div>
+                <div
+                  class="portfolio__ellipse portfolio__ellipse-portraits"
+                  aria-label="ellipse-link portraits"
+                >
+                  <a href="portraits.html" class="portfolio__link">portraits</a>
+                </div>
+                <div
+                  class="portfolio__ellipse portfolio__ellipse-portraits"
+                  aria-label="ellipse-link planet"
+                >
+                  <a href="planet.html" class="portfolio__link">planet</a>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section class="video-section" aria-label="main video">
-        <div class="container">
-          <div class="video-section__wrapper">
-            <video
-              controls
-              muted
-              src="assets/video/main.mp4"
-              class="main__video-mp4"
-              type="video/mp4"
-            ></video>
+        </section>
+        <section class="video-section" aria-label="main video">
+          <div class="container">
+            <div class="video-section__wrapper">
+              <video
+                controls
+                muted
+                playsinline
+                preload="metadata"
+                class="main__video-mp4"
+              >
+                <source src="assets/video/main.mp4" type="video/mp4" />
+              </video>
+            </div>
           </div>
-        </div>
-      </section>
-      <section class="seeing" aria-label="seeing in my camera section">
-        <div class="container">
-          <div class="seeing__wrapper">
-            <img
-              src="assets/img/main/seeing.webp"
-              alt="photo by Elena Panasyuk"
-              class="seeing__img"
-            />
-            <p class="seeing__inside-title">see you in my camera</p>
-            <p class="seeing__title">
-              <a href="contacts.html">Ваша Панасюк.</a>
-            </p>
+        </section>
+        <section class="seeing" aria-label="seeing in my camera section">
+          <div class="container">
+            <div class="seeing__wrapper">
+              <img
+                src="assets/img/main/seeing.webp"
+                alt="photo by Elena Panasyuk"
+                class="seeing__img"
+              />
+              <p class="seeing__inside-title">see you in my camera</p>
+              <p class="seeing__title">
+                <a href="contacts.html">Ваша Панасюк.</a>
+              </p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </main>
     <footer class="create_dev">
       <a href="https://t.me/kenny_d_a" rel="noopener noreferrer" target="_blank"
