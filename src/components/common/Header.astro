@@ -1,0 +1,42 @@
+---
+import MenuButton from "./MenuButton.astro";
+
+interface Props {
+  title: string;
+  menuClass?: string;
+  menuTitleClass?: string;
+}
+
+const {
+  title,
+  menuClass = "",
+  menuTitleClass = "header-projects__title-menu",
+} = Astro.props;
+---
+
+<header class="header-projects">
+  <div class="container-projects">
+    <div class="header-projects__wrapper">
+
+      <MenuButton
+        className={menuClass}
+        titleClass={menuTitleClass}
+      />
+
+      <a
+        href="/"
+        class="header-projects__link-logo"
+        aria-label="Link to main page"
+      >
+        <h2 class="header__logo header-projects__logo">
+          elena panasyuk
+        </h2>
+      </a>
+
+    </div>
+
+    <h2 class="first-section__wrapper-title header-projects__title">
+      {title}
+    </h2>
+  </div>
+</header>

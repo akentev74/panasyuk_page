@@ -1,0 +1,28 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MenuButton from "../components/common/MenuButton.astro";
+
+import ContactPhoto from "../components/contacts/ContactPhoto.astro";
+import ContactInformation from "../components/contacts/ContactInformation.astro";
+import ContactDisclaimer from "../components/contacts/ContactDisclaimer.astro";
+
+import "../contacts/contacts.css";
+---
+
+<BaseLayout title="Contacts — Elena Panasyuk" lang="ru" showFooter={false}>
+  <main>
+    <MenuButton
+      className="wrapper-menu_contacts"
+      titleClass="title-menu_contacts"
+    />
+
+    <section class="contacts-section">
+      <ContactPhoto />
+
+      <div class="contacts-section__right">
+        <ContactInformation />
+        <ContactDisclaimer />
+      </div>
+    </section>
+  </main>
+</BaseLayout>

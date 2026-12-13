@@ -6,9 +6,15 @@ interface Props {
   title?: string;
   description?: string;
   lang?: "ru" | "en";
+  showFooter?: boolean;
 }
 
-const { title = "Elena Panasyuk", description, lang = "ru" } = Astro.props;
+const {
+  title = "Elena Panasyuk",
+  description,
+  lang = "ru",
+  showFooter = true,
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -37,10 +43,10 @@ const { title = "Elena Panasyuk", description, lang = "ru" } = Astro.props;
 
     <slot />
 
-    <Footer />
+    {showFooter && <Footer />}
 
     <script>
-      import "../../scripts/common.js";
+      import "../scripts/common.js";
     </script>
   </body>
 </html>

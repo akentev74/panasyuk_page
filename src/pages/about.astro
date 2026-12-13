@@ -1,0 +1,34 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import Header from "../components/common/Header.astro";
+import ContactFooter from "../components/common/ContactFooter.astro";
+
+import Biography from "../components/about/Biography.astro";
+import PhotographyTool from "../components/about/PhotographyTool.astro";
+import PhotographyDepth from "../components/about/PhotographyDepth.astro";
+import Professional from "../components/about/Professional.astro";
+
+import "../about/about.css";
+---
+
+<BaseLayout title="About — Elena Panasyuk" lang="ru">
+  <Header
+    title="about"
+    menuClass="wrapper-menu_contacts"
+    menuTitleClass="title-menu_contacts"
+  />
+
+  <main>
+    <section class="bio">
+      <div class="bio__container">
+        <Biography />
+        <PhotographyTool />
+        <PhotographyDepth />
+        <Professional />
+      </div>
+    </section>
+  </main>
+
+  <ContactFooter />
+</BaseLayout>

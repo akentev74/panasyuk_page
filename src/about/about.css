@@ -273,3 +273,16 @@
     opacity: 0.7;
   }
 }
+/* Biography localization */
+
+.bio .text-en {
+  display: none;
+}
+
+html[lang="en"] .bio .text-ru {
+  display: none;
+}
+
+html[lang="en"] .bio .text-en {
+  display: inline;
+}
