@@ -1,0 +1,39 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import MenuButton from "../components/common/MenuButton.astro";
+
+import FirstMain from "../components/home/FirstMain.astro";
+import Beauty from "../components/home/Beauty.astro";
+import Manifest from "../components/home/Manifest.astro";
+import Show from "../components/home/Show.astro";
+import Hero from "../components/home/Hero.astro";
+import Portfolio from "../components/home/Portfolio.astro";
+import MainVideo from "../components/home/MainVideo.astro";
+import Seeing from "../components/home/Seeing.astro";
+import ScrollLine from "../components/home/ScrollLine.astro";
+
+import "../../index.css";
+---
+
+<BaseLayout title="Panasyuk" lang="ru">
+  <main>
+    <MenuButton />
+
+    <FirstMain />
+
+    <ScrollLine>
+      <Beauty />
+      <Manifest />
+      <Show />
+      <Hero />
+      <Portfolio />
+      <MainVideo />
+      <Seeing />
+    </ScrollLine>
+  </main>
+
+  <script>
+    import "../../scripts/pages/home.js";
+  </script>
+</BaseLayout>

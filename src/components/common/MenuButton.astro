@@ -1,0 +1,26 @@
+---
+interface Props {
+  className?: string;
+  titleClass?: string;
+}
+
+const {
+  className = "",
+  titleClass = "",
+} = Astro.props;
+---
+
+<button
+  class:list={["wrapper-menu", className]}
+  type="button"
+  data-menu-open
+  aria-controls="site-menu"
+  aria-expanded="false"
+  aria-label="Open menu"
+>
+  <svg class="burger-menu" aria-hidden="true">
+    <use href="/assets/sprites.svg#burger-icon"></use>
+  </svg>
+
+  <span class:list={["title-menu", titleClass]}>menu</span>
+</button>
