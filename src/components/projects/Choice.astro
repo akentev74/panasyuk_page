@@ -1,0 +1,50 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const main = project.images.find(
+  (image) => image.role === "main"
+);
+
+const portraits = project.images.filter(
+  (image) => image.role === "portrait"
+);
+---
+
+<section
+  class="choice"
+  aria-label="photo-set of Choice by Elena Panasyuk"
+>
+  <div class="choice__wrapper">
+
+    <div class="choice__firstPhoto">
+      <h1 class="artDecor__title">
+        {project.title}
+      </h1>
+
+      {main && (
+        <img
+          src={main.src}
+          alt={main.alt}
+          class="choice__img"
+        />
+      )}
+    </div>
+
+    <div class="choice__wrapper-right">
+      {portraits.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="choice__portrait"
+        />
+      ))}
+    </div>
+
+  </div>
+</section>

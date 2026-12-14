@@ -1,0 +1,62 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const rows = [];
+
+for (let i = 0; i < project.images.length; i += 4) {
+  rows.push(project.images.slice(i, i + 4));
+}
+---
+
+<section class="artDecor">
+  <div class="artDecor-modal" aria-label="Modal window for image">
+    <div class="artDecor-modal__overlay"></div>
+
+    <div class="artDecor-modal__content">
+      <img alt="" class="artDecor-modal__img" />
+
+      <button
+        type="button"
+        class="artDecor-modal__close"
+        aria-label="Close image"
+      >
+        &times;
+      </button>
+    </div>
+  </div>
+
+  {rows.map((row, rowIndex) => (
+    <div
+      class="artDecor__wrapper-img"
+      aria-label={`${rowIndex + 1} row of photos ${project.title} by Elena Panasyuk`}
+    >
+      {row.map((image, imageIndex) => (
+        rowIndex === 0 && imageIndex === 0 ? (
+          <div class="artDecor__wrapper-img-1__firstImg">
+            <h1 class="artDecor__title">
+              {project.title}
+            </h1>
+
+            <img
+              src={image.src}
+              alt={image.alt}
+              class="artDecor__img"
+            />
+          </div>
+        ) : (
+          <img
+            src={image.src}
+            alt={image.alt}
+            class="artDecor__img"
+          />
+        )
+      ))}
+    </div>
+  ))}
+</section>

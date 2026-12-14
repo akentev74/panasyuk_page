@@ -1,0 +1,135 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const main = project.images.find(
+  (image) => image.role === "main"
+);
+
+const secondary = project.images.find(
+  (image) => image.role === "secondary"
+);
+
+const outsideFirst = project.images.find(
+  (image) => image.role === "outside-first"
+);
+
+const outsideSecond = project.images.find(
+  (image) => image.role === "outside-second"
+);
+
+const secondPart = project.images.filter(
+  (image) => image.role === "second-part"
+);
+
+const thirdPartMain = project.images.find(
+  (image) => image.role === "third-part-main"
+);
+
+const thirdPartSecondary = project.images.find(
+  (image) => image.role === "third-part-secondary"
+);
+---
+
+<section class="kidIt" aria-label="photo-set KidIt by Elena Panasyuk">
+  <div class="container-projects">
+    <div class="kidIt__wrapper">
+
+      <div class="kidIt__left-part">
+        <div class="kidIt__left-part__title">
+
+          <h1 class="artDecor__title">
+            {project.title}
+          </h1>
+
+          {project.description && (
+            <svg class="kidIt-icon">
+              <use href="/assets/sprites.svg#plus-icon"></use>
+            </svg>
+          )}
+
+        </div>
+
+        {main && (
+          <img
+            src={main.src}
+            alt={main.alt}
+            class="kidIt__img-left"
+          />
+        )}
+      </div>
+
+      <div class="kidIt__right-part">
+
+        {project.description && (
+          <h2 class="kidIt__text">
+            {project.description}
+          </h2>
+        )}
+
+        {secondary && (
+          <img
+            src={secondary.src}
+            alt={secondary.alt}
+            class="kidIt__img-right"
+          />
+        )}
+
+        <div class="kidIt__right-part-outside">
+
+          {outsideFirst && (
+            <img
+              src={outsideFirst.src}
+              alt={outsideFirst.alt}
+              class="kidIt__img-outside"
+            />
+          )}
+
+          {outsideSecond && (
+            <img
+              src={outsideSecond.src}
+              alt={outsideSecond.alt}
+              class="kidIt__img-outside2"
+            />
+          )}
+
+        </div>
+      </div>
+    </div>
+
+    <div class="kidIt__secondPart">
+      {secondPart.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="kidIt__secondPart__img"
+        />
+      ))}
+    </div>
+
+    <div class="kidIt__thirdPart">
+
+      {thirdPartMain && (
+        <img
+          src={thirdPartMain.src}
+          alt={thirdPartMain.alt}
+          class="kidIt__thirdPart__img"
+        />
+      )}
+
+      {thirdPartSecondary && (
+        <img
+          src={thirdPartSecondary.src}
+          alt={thirdPartSecondary.alt}
+          class="kidIt__thirdPart__img2"
+        />
+      )}
+
+    </div>
+  </div>
+</section>

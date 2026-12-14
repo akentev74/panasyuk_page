@@ -1,0 +1,43 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+---
+
+<section
+  class="twinPeaks"
+  aria-label="photo-set Twin Peaks by Elena Panasyuk"
+>
+  <div class="container-projects">
+
+    <h1 class="artDecor__title twinPeaks__title">
+      {project.title}
+    </h1>
+
+    <div class="twinPeaks__wrapper-main">
+
+      <svg class="twinPeaks__icon-left">
+        <use href="/assets/sprites.svg#left-arrow-icon"></use>
+      </svg>
+
+      <div class="twinPeaks__wrapper">
+        {project.images.map((image) => (
+          <img
+            src={image.src}
+            alt={image.alt}
+            class="twinPeaks__img"
+          />
+        ))}
+      </div>
+
+      <svg class="twinPeaks__icon-right">
+        <use href="/assets/sprites.svg#right-arrow-icon"></use>
+      </svg>
+
+    </div>
+  </div>
+</section>

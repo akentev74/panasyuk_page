@@ -1,0 +1,76 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const leftImages = project.images.filter(
+  (image) => image.role === "left"
+);
+
+const rightTitle = project.images.find(
+  (image) => image.role === "right-title"
+);
+
+const rightMiddle = project.images.find(
+  (image) => image.role === "right-middle"
+);
+
+const rightMobile = project.images.find(
+  (image) => image.role === "right-mobile"
+);
+---
+
+<section class="yuga" aria-label="photo-set Yuga by Elena Panasyuk">
+  <div class="container-projects">
+    <div class="yuga__wrapper">
+
+      <div class="yuga__left-wrapper">
+        {leftImages.map((image) => (
+          <img
+            src={image.src}
+            alt={image.alt}
+            class="yuga__left-img"
+          />
+        ))}
+      </div>
+
+      <div class="yuga__right-wrapper">
+
+        <div class="yuga__title-photo">
+          <h1 class="artDecor__title yuga__title">
+            {project.title}
+          </h1>
+
+          {rightTitle && (
+            <img
+              src={rightTitle.src}
+              alt={rightTitle.alt}
+              class="yuga__right-img"
+            />
+          )}
+        </div>
+
+        {rightMiddle && (
+          <img
+            src={rightMiddle.src}
+            alt={rightMiddle.alt}
+            class="yuga__right-img-middle"
+          />
+        )}
+
+        {rightMobile && (
+          <img
+            src={rightMobile.src}
+            alt={rightMobile.alt}
+            class="yuga__right-img yuga__mobile"
+          />
+        )}
+
+      </div>
+    </div>
+  </div>
+</section>

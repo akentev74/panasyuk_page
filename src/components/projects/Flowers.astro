@@ -1,0 +1,47 @@
+---
+import type { PhotoProject, ProjectImage } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const rows: ProjectImage[][] = [];
+
+for (let i = 0; i < project.images.length; i += 2) {
+  rows.push(project.images.slice(i, i + 2));
+}
+---
+
+<section
+  class="flowers"
+  aria-label="photo-set Love Flowers by Elena Panasyuk"
+>
+  <div class="container-projects">
+
+    <h1 class="artDecor__title flowers__title">
+      {project.title}
+    </h1>
+
+    {rows.map((row, rowIndex) => (
+      <div
+        class="flowers__wrapper"
+        aria-label={`${rowIndex + 1} row of photo Love flowers`}
+      >
+        {row.map((image, imageIndex) => (
+          <img
+            src={image.src}
+            alt={image.alt}
+            class={
+              (rowIndex + imageIndex) % 2 === 0
+                ? "flowers__img-big"
+                : "flowers__img-little"
+            }
+          />
+        ))}
+      </div>
+    ))}
+
+  </div>
+</section>

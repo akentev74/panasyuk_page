@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import Header from "../components/common/Header.astro";
+import ContactFooter from "../components/common/ContactFooter.astro";
+
+import ArtDecor from "../components/projects/ArtDecor.astro";
+import Sobaka from "../components/projects/Sobaka.astro";
+import Flowers from "../components/projects/Flowers.astro";
+import Liza from "../components/projects/Liza.astro";
+import Choice from "../components/projects/Choice.astro";
+import TwinPeaks from "../components/projects/TwinPeaks.astro";
+import KidIt from "../components/projects/KidIt.astro";
+import Yuga from "../components/projects/Yuga.astro";
+import Voron from "../components/projects/Voron.astro";
+
+import { projects } from "../data/projects";
+
+import "../projects/projects.css";
+
+const projectComponents = {
+  artdecor: ArtDecor,
+  sobaka: Sobaka,
+  flowers: Flowers,
+  liza: Liza,
+  choice: Choice,
+  "twin-peaks": TwinPeaks,
+  kidit: KidIt,
+  yuga: Yuga,
+  voron: Voron,
+};
+---
+
+<BaseLayout title="Projects — Elena Panasyuk" lang="ru">
+  <main>
+    <Header title="projects" />
+
+    {projects.map((project) => {
+      const Component = projectComponents[project.id];
+
+      return <Component project={project} />;
+    })}
+  </main>
+
+  <ContactFooter />
+
+  <script>
+    import "../scripts/pages/projects.js";
+  </script>
+</BaseLayout>

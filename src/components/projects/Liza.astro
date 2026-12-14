@@ -1,0 +1,76 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const main = project.images.find(
+  (image) => image.role === "main"
+);
+
+const secondary = project.images.find(
+  (image) => image.role === "secondary"
+);
+
+const bwMain = project.images.find(
+  (image) => image.role === "bw-main"
+);
+
+const bwSecondary = project.images.find(
+  (image) => image.role === "bw-secondary"
+);
+---
+
+<section
+  class="liza"
+  aria-label="photo-set of Liza by Elena Panasyuk"
+>
+  <div class="liza__wrapper">
+
+    <div class="liza__firstPhoto">
+      <h1 class="artDecor__title liza__title">
+        {project.title}
+      </h1>
+
+      {main && (
+        <img
+          src={main.src}
+          alt={main.alt}
+          class="liza__img"
+        />
+      )}
+    </div>
+
+    {secondary && (
+      <img
+        src={secondary.src}
+        alt={secondary.alt}
+        class="liza__img2"
+      />
+    )}
+
+  </div>
+
+  <div class="liza__wrapper-black">
+
+    {bwMain && (
+      <img
+        src={bwMain.src}
+        alt={bwMain.alt}
+        class="liza__img-black"
+      />
+    )}
+
+    {bwSecondary && (
+      <img
+        src={bwSecondary.src}
+        alt={bwSecondary.alt}
+        class="liza__img-black-2"
+      />
+    )}
+
+  </div>
+</section>

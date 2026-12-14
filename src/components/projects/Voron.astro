@@ -1,0 +1,31 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const main = project.images.find((image) => image.role === "main");
+
+const secondary = project.images.find((image) => image.role === "secondary");
+---
+
+<section class="voron" aria-label="photo-set voron by Elena Panasyuk">
+  <div class="container-projects">
+    <div class="voron__wrapper">
+      <div class="voron__right-img">
+        {main && <img src={main.src} alt={main.alt} class="voron__main-img" />}
+
+        <div class="voron__title-img">
+          <h1 class="artDecor__title voron__title">{project.title}</h1>
+
+          {secondary && (
+            <img src={secondary.src} alt={secondary.alt} class="voron__img" />
+          )}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

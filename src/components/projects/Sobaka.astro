@@ -1,0 +1,77 @@
+---
+import type { PhotoProject } from "../../types/project";
+
+interface Props {
+  project: PhotoProject;
+}
+
+const { project } = Astro.props;
+
+const cover = project.images.find(
+  (image) => image.role === "cover"
+);
+
+const portrait = project.images.find(
+  (image) => image.role === "portrait"
+);
+
+const magazineImages = project.images.filter(
+  (image) => image.role === "magazine"
+);
+---
+
+<section
+  class="sobaka"
+  aria-label="photo-set for magazine Sobaka.ru by Elena Panasyuk"
+>
+  <div class="sobaka__wrapper">
+
+    {cover && (
+      <img
+        src={cover.src}
+        alt={cover.alt}
+        class="sobaka__img"
+      />
+    )}
+
+    <div class="sobaka__wraper-eleonora">
+      <h1 class="artDecor__title sobaka__title">
+        {project.title}
+      </h1>
+
+      {portrait && (
+        <img
+          src={portrait.src}
+          alt={portrait.alt}
+          class="sobaka__img"
+        />
+      )}
+    </div>
+
+  </div>
+
+  {project.video && (
+    <div class="video-section__wrapper">
+      <video
+        controls
+        muted
+        class="main__video-mp4"
+      >
+        <source
+          src={project.video.src}
+          type={project.video.type}
+        />
+      </video>
+    </div>
+  )}
+
+  <div class="sobaka__wrapper-magazine">
+    {magazineImages.map((image) => (
+      <img
+        src={image.src}
+        alt={image.alt}
+        class="sobaka__img-interview"
+      />
+    ))}
+  </div>
+</section>
