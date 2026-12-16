@@ -37,14 +37,17 @@
   opacity: 0;
   display: block;
   z-index: 3;
+  pointer-events: none;
 }
 
-.lisbon__wrapper-title:hover .lisbon__main-img {
-  opacity: 0;
-}
+@media (hover: hover) and (pointer: fine) {
+  .lisbon__main-img:hover {
+    opacity: 0;
+  }
 
-.lisbon__wrapper-title:hover .lisbon__main-img-bw {
-  opacity: 1;
+  .lisbon__main-img:hover + .lisbon__main-img-bw {
+    opacity: 1;
+  }
 }
 
 .lisbon__main-img-scale {

@@ -32,11 +32,9 @@
 }
 
 .dagestan__first-wrapper__img-little {
-  align-self: center;
+  align-self: end;
   height: 30vw;
   object-fit: cover;
-  transition: height 1.7s cubic-bezier(0.33, 1, 0.68, 1);
-  will-change: height; /* Оптимизация производительности */
 }
 
 .sup-year {
@@ -70,12 +68,6 @@
   filter: brightness(0.7);
   transition: all 1.7s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: transform, opacity, filter;
-}
-
-.dagestan__women-wrapper__img-main.animated {
-  transform: scale(1);
-  opacity: 1;
-  filter: brightness(1);
 }
 
 .dagestan__hourse-block {

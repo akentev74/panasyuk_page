@@ -1,0 +1,18 @@
+---
+import { oldPhotos } from "../../data/planet";
+---
+
+<section
+  class="old"
+  aria-label="photo-set of old person by Elena Panasyuk"
+>
+  <div class="old__wrapper">
+    {oldPhotos.map((image) => (
+      <img
+        src={image.src}
+        alt={image.alt}
+        class="old__img"
+      />
+    ))}
+  </div>
+</section>

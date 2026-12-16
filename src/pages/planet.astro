@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import Header from "../components/common/Header.astro";
+import ContactFooter from "../components/common/ContactFooter.astro";
+
+import Old from "../components/planet/Old.astro";
+import Dagestan from "../components/planet/Dagestan.astro";
+import LaCoruna from "../components/planet/LaCoruna.astro";
+import Madrid from "../components/planet/Madrid.astro";
+import Istanbul from "../components/planet/Istanbul.astro";
+import Lisbon from "../components/planet/Lisbon.astro";
+import Porto from "../components/planet/Porto.astro";
+
+import "../planet/planet.css";
+---
+
+<BaseLayout title="Planet — Elena Panasyuk" lang="ru">
+  <main>
+    <Header title="planet" />
+
+    <Old />
+    <Dagestan />
+    <LaCoruna />
+    <Madrid />
+    <Istanbul />
+    <Lisbon />
+    <Porto />
+  </main>
+
+  <ContactFooter />
+
+  <script>
+    import "../scripts/pages/planet.js";
+  </script>
+</BaseLayout>

@@ -1,0 +1,40 @@
+---
+import { porto } from "../../data/planet";
+import PlanetHeading from "./PlanetHeading.astro";
+
+const { title, images, ariaLabel } = porto;
+---
+
+<section class="porto" aria-label={ariaLabel}>
+  <div class="container__planet">
+
+    <div class="porto__wrapper-title">
+      <PlanetHeading title={title} />
+
+      <img
+        src={images.main.src}
+        alt={images.main.alt}
+        class="porto__main-img"
+      />
+    </div>
+
+    <div class="porto__wrapper">
+      {images.pair.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="porto__img"
+        />
+      ))}
+    </div>
+
+    <div class="porto__wrapper-end">
+      <img
+        src={images.last.src}
+        alt={images.last.alt}
+        class="porto__last-img"
+      />
+    </div>
+
+  </div>
+</section>

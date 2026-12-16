@@ -1,0 +1,38 @@
+---
+import { madrid } from "../../data/planet";
+import PlanetHeading from "./PlanetHeading.astro";
+
+const { title, images, ariaLabel } = madrid;
+---
+
+<section class="madrid" aria-label={ariaLabel}>
+  <div class="container__planet">
+
+    <div class="laCoruna__title-img">
+      <PlanetHeading title={title} />
+
+      <img
+        src={images.main.src}
+        alt={images.main.alt}
+        class="madrid__main-img"
+      />
+    </div>
+
+    <div class="madrid__wrapper">
+
+      <img
+        src={images.left.src}
+        alt={images.left.alt}
+        class="madrid__left-img"
+      />
+
+      <img
+        src={images.right.src}
+        alt={images.right.alt}
+        class="madrid__right-img"
+      />
+
+    </div>
+
+  </div>
+</section>

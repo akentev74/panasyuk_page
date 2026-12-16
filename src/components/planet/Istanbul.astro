@@ -1,0 +1,28 @@
+---
+import { istanbul } from "../../data/planet";
+import PlanetHeading from "./PlanetHeading.astro";
+
+const { title, images, ariaLabel } = istanbul;
+---
+
+<section class="istanbul" aria-label={ariaLabel}>
+  <div class="container__planet">
+
+    <div class="istanbul__wrapper">
+      <PlanetHeading title={title} />
+
+      <img
+        src={images.main.src}
+        alt={images.main.alt}
+        class="istanbul__main-img"
+      />
+
+      <img
+        src={images.secondary.src}
+        alt={images.secondary.alt}
+        class="istanbul__img"
+      />
+    </div>
+
+  </div>
+</section>

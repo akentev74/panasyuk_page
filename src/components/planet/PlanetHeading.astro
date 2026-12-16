@@ -1,0 +1,20 @@
+---
+import type { PlanetTitle } from "../../types/planet";
+
+interface Props {
+  title: PlanetTitle;
+}
+
+const { title } = Astro.props;
+---
+
+<h1 class="artDecor__title dagestan__title">
+  {title.text}
+  {title.day && (
+    <>
+      <sup class="sup-year">{title.day}</sup>{", "}
+    </>
+  )}
+  <sup class="sup-year">{title.year}</sup>
+  {title.suffix}
+</h1>

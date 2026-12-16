@@ -1,0 +1,96 @@
+---
+import { dagestan } from "../../data/planet";
+import PlanetHeading from "./PlanetHeading.astro";
+
+const { title, images, ariaLabel } = dagestan;
+---
+
+<section class="dagestan" aria-label={ariaLabel}>
+  <div class="container__planet">
+
+    <div class="dagestan__first-wrapper">
+
+      <div class="dagestan__title-img">
+
+        <PlanetHeading title={title} />
+
+        <img
+          src={images.main.src}
+          alt={images.main.alt}
+          class="dagestan__first-wrapper__img"
+        />
+
+      </div>
+
+      <img
+        src={images.small.src}
+        alt={images.small.alt}
+        class="dagestan__first-wrapper__img-little"
+      />
+
+    </div>
+
+    <div class="dagestan__women-wrapper">
+
+      <div class="dagestan__women-block">
+        {images.womenLeft.map((image) => (
+          <img
+            src={image.src}
+            alt={image.alt}
+            class="dagestan__women-wrapper__img"
+          />
+        ))}
+      </div>
+
+      <img
+        src={images.womenRight.src}
+        alt={images.womenRight.alt}
+        class="dagestan__women-wrapper__img"
+      />
+
+    </div>
+
+    <img
+      src={images.womenMain.src}
+      alt={images.womenMain.alt}
+      class="dagestan__women-wrapper__img-main"
+    />
+
+    <div class="dagestan__hourse-block">
+
+      <img
+        src={images.horse.src}
+        alt={images.horse.alt}
+        class="dagestan__hourse-block__img"
+      />
+
+      <img
+        src={images.horseMain.src}
+        alt={images.horseMain.alt}
+        class="dagestan__hourse-block__img-main"
+      />
+
+    </div>
+
+    <div class="dagestan__plane-block">
+
+      <img
+        src={images.plane.src}
+        alt={images.plane.alt}
+        class="dagestan__hourse-plane__img"
+      />
+
+    </div>
+
+    <div class="dagestan__field-block">
+
+      <img
+        src={images.field.src}
+        alt={images.field.alt}
+        class="dagestan__field-block__img"
+      />
+
+    </div>
+
+  </div>
+</section>

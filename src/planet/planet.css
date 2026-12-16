@@ -7,3 +7,15 @@
 @import url(styles/istanbul.css);
 @import url(styles/lisbon.css);
 @import url(styles/porto.css);
+
+/* Scroll-driven animations */
+
+.dagestan__first-wrapper__img-little,
+.dagestan__women-wrapper__img-main,
+.dagestan__hourse-block__img,
+.laCoruna__first-wrapper__img,
+.laCoruna__img-right,
+.istanbul__img,
+.lisbon__main-img-scale {
+  transition: none;
+}

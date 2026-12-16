@@ -1,0 +1,54 @@
+---
+import { lisbon } from "../../data/planet";
+import PlanetHeading from "./PlanetHeading.astro";
+
+const { title, images, ariaLabel } = lisbon;
+---
+
+<section class="lisbon" aria-label={ariaLabel}>
+  <div class="container__planet">
+
+    <div class="lisbon__wrapper-title">
+      <PlanetHeading title={title} />
+
+      <div class="lisbon__img-wrapper">
+
+        <img
+          src={images.main.src}
+          alt={images.main.alt}
+          class="lisbon__main-img"
+        />
+
+        <img
+          src={images.bw.src}
+          alt={images.bw.alt}
+          class="lisbon__main-img-bw"
+        />
+
+      </div>
+    </div>
+
+    <img
+      src={images.scale.src}
+      alt={images.scale.alt}
+      class="lisbon__main-img-scale"
+    />
+
+    <div class="lisbon__wrapper">
+
+      <img
+        src={images.left.src}
+        alt={images.left.alt}
+        class="lisbon__wrapper__img"
+      />
+
+      <img
+        src={images.right.src}
+        alt={images.right.alt}
+        class="lisbon__wrapper__img-right"
+      />
+
+    </div>
+
+  </div>
+</section>
