@@ -1,0 +1,52 @@
+---
+import { secondBlockPhoto } from "../../data/portraits";
+
+const { bay, antohaMC, photoMan } = secondBlockPhoto;
+---
+
+<section
+  class="secondBlockPhoto"
+  aria-label="second block with portraits"
+>
+  <div class="container_portraits">
+
+    <div class="secondBlockPhoto__wrapper-bay">
+      <img
+        src={bay.first.src}
+        alt={bay.first.alt}
+        class="secondBlockPhoto__bay-img"
+      />
+
+      <img
+        src={bay.second.src}
+        alt={bay.second.alt}
+        class="secondBlockPhoto__bay-img-2"
+      />
+    </div>
+
+    <div class="secondBlockPhoto__wrapper-antohaMC">
+      <img
+        src={antohaMC.first.src}
+        alt={antohaMC.first.alt}
+        class="secondBlockPhoto__antohaMC-img"
+      />
+
+      <img
+        src={antohaMC.second.src}
+        alt={antohaMC.second.alt}
+        class="secondBlockPhoto__antohaMC-img-2"
+      />
+    </div>
+
+    <div class="secondBlockPhoto__wrapper-photoMan">
+      {photoMan.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="secondBlockPhoto__photoMan-img"
+        />
+      ))}
+    </div>
+
+  </div>
+</section>

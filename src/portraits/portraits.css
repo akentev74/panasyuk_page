@@ -12,3 +12,109 @@
   max-width: 1980px;
   margin: 0 auto;
 }
+
+/* Scroll-driven zoom */
+
+.secondBlockPhoto__bay-img-2,
+.setInForest__wrapper-river-img-1,
+.studio__wrapper-girl-tights-img-left,
+.studio__wrapper-studioTsenev-img-left,
+.studio__wrapper-studioTsenev-img-right {
+  transition-property: opacity;
+}
+
+[data-photo-card-toggle] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-photo-card-toggle]:focus:not(:focus-visible) {
+  outline: none;
+}
+
+[data-photo-card-toggle]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Photo reveal */
+
+.naked-women .naked-women__hidden-img {
+  display: none;
+}
+
+.naked-women.is-photo-revealed .naked-women__hidden-img {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Mobile photo reveal */
+
+@media (max-width: 620px) {
+  .moscowPeople__moscowMan-img_hidden {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+      opacity 0.3s ease,
+      visibility 0s linear 0.3s;
+  }
+
+  .is-photo-revealed .moscowPeople__moscowMan-img_hidden {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    transition-delay: 0s;
+  }
+}
+
+@media (max-width: 620px) and (prefers-reduced-motion: reduce) {
+  .moscowPeople__moscowMan-img_hidden {
+    transition: none;
+  }
+}
+
+/* Image swap */
+
+.is-swap-ready [data-image-swap-first],
+.is-swap-ready [data-image-swap-second] {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.is-swap-ready .is-current {
+  display: block;
+  opacity: 1;
+}
+
+.is-swap-ready.is-swap-fading .is-current {
+  opacity: 0;
+}
+
+[data-image-swap-toggle] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-image-swap-toggle]:focus:not(:focus-visible) {
+  outline: none;
+}
+
+[data-image-swap-toggle]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-swap-ready [data-image-swap-first],
+  .is-swap-ready [data-image-swap-second] {
+    transition: none;
+  }
+}

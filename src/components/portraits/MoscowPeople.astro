@@ -1,0 +1,87 @@
+---
+import { moscowPeople } from "../../data/portraits";
+
+const { ironMan, sexyLady, moscowMan } = moscowPeople;
+---
+
+<section class="moscowPeople" aria-label="third block with photo-portraits">
+  <div class="container_portraits">
+    <div
+      class="moscowPeople__wrapper-ironMan"
+      aria-label="photo-block of Big Man"
+    >
+      <div class="moscowPeople__wrapper-ironMan-left" data-image-swap>
+        <img
+          src={ironMan.main.src}
+          alt={ironMan.main.alt}
+          class="moscowPeople__ironMan-img-1"
+          data-image-swap-first
+        />
+
+        <img
+          src={ironMan.hidden.src}
+          alt={ironMan.hidden.alt}
+          class="moscowPeople__ironMan-img-3"
+          data-image-swap-second
+        />
+
+        <svg
+          class="moscowPeople__icon"
+          data-image-swap-toggle
+          role="button"
+          tabindex="0"
+          aria-pressed="false"
+          aria-label="Переключить фотографию"
+        >
+          <use href="/assets/sprites.svg#plus-icon"></use>
+        </svg>
+      </div>
+
+      <img
+        src={ironMan.secondary.src}
+        alt={ironMan.secondary.alt}
+        class="moscowPeople__ironMan-img-2"
+      />
+    </div>
+
+    <div
+      class="moscowPeople__wrapper-sexyLady"
+      aria-label="photo-block of sexy lady"
+    >
+      {sexyLady.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="moscowPeople__sexyLady-img"
+        />
+      ))}
+    </div>
+
+    <div
+      class="moscowPeople__wrapper-moscowMan"
+      aria-label="photo-block of moscow Man"
+    >
+      <img
+        src={moscowMan.hidden.src}
+        alt={moscowMan.hidden.alt}
+        class="moscowPeople__moscowMan-img moscowPeople__moscowMan-img_hidden"
+      />
+
+      <img
+        src={moscowMan.main.src}
+        alt={moscowMan.main.alt}
+        class="moscowPeople__moscowMan-img moscowPeople__moscowMan-img_2"
+      />
+
+      <img
+        src={moscowMan.secondary.src}
+        alt={moscowMan.secondary.alt}
+        class="moscowPeople__moscowMan-img"
+      />
+
+      <svg class="portraitsPhoto-cards__icon moscowMan__icon">
+        <use href="/assets/sprites.svg#plus-icon"></use>
+      </svg>
+    </div>
+  </div>
+</section>

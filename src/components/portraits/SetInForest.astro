@@ -1,0 +1,54 @@
+---
+import { setInForest } from "../../data/portraits";
+
+const { river, forest } = setInForest;
+---
+
+<section
+  class="setInForest"
+  aria-label="photoset in forest by Elena Panasyuk"
+>
+  <div class="container_portraits">
+
+    <div class="setInForest__wrapper-river">
+
+      <img
+        src={river.hidden.src}
+        alt={river.hidden.alt}
+        class="setInForest__wrapper-river-img-1 moscowPeople__moscowMan-img_hidden"
+      />
+
+      <img
+        src={river.main.src}
+        alt={river.main.alt}
+        class="setInForest__wrapper-river-img-2"
+      />
+
+      <svg class="portraitsPhoto-cards__icon tsenevRiver__icon">
+        <use href="/assets/sprites.svg#plus-icon"></use>
+      </svg>
+
+    </div>
+
+    <div class="setInForest__wrapper-forest">
+
+      <img
+        src={forest.hidden.src}
+        alt={forest.hidden.alt}
+        class="setInForest__wrapper-forest-img moscowPeople__moscowMan-img_hidden"
+      />
+
+      <img
+        src={forest.main.src}
+        alt={forest.main.alt}
+        class="setInForest__wrapper-forest-img"
+      />
+
+      <svg class="portraitsPhoto-cards__icon forestWomen__icon">
+        <use href="/assets/sprites.svg#plus-icon"></use>
+      </svg>
+
+    </div>
+
+  </div>
+</section>

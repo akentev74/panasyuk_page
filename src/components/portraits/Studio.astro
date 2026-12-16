@@ -1,0 +1,68 @@
+---
+import { studio } from "../../data/portraits";
+
+const { main, girlTights, plasticGirl, studioTsenev } = studio;
+---
+
+<section class="studio">
+  <div class="container_portraits">
+
+    <img
+      src={main.src}
+      alt={main.alt}
+      class="studio_main-img"
+    />
+
+    <div
+      class="studio__wrapper-girl-tights"
+      aria-label="photo-set of girl in tights"
+    >
+      <img
+        src={girlTights.hidden.src}
+        alt={girlTights.hidden.alt}
+        class="studio__wrapper-girl-tights-img-left moscowPeople__moscowMan-img_hidden"
+      />
+
+      <img
+        src={girlTights.main.src}
+        alt={girlTights.main.alt}
+        class="studio__wrapper-girl-tights-img-right"
+      />
+
+      <svg class="portraitsPhoto-cards__icon girl-tights__icon">
+        <use href="/assets/sprites.svg#plus-icon"></use>
+      </svg>
+    </div>
+
+    <div
+      class="studio__wrapper-plasticGirl"
+      aria-label="photo-set of plastic girl"
+    >
+      {plasticGirl.map((image) => (
+        <img
+          src={image.src}
+          alt={image.alt}
+          class="studio__wrapper-plasticGirl-img"
+        />
+      ))}
+    </div>
+
+    <div
+      class="studio__wrapper-studioTsenev"
+      aria-label="photo-set of girl in tights"
+    >
+      <img
+        src={studioTsenev.left.src}
+        alt={studioTsenev.left.alt}
+        class="studio__wrapper-studioTsenev-img-left"
+      />
+
+      <img
+        src={studioTsenev.right.src}
+        alt={studioTsenev.right.alt}
+        class="studio__wrapper-studioTsenev-img-right"
+      />
+    </div>
+
+  </div>
+</section>

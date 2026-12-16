@@ -148,12 +148,6 @@
   .moscowPeople__moscowMan-img_2 {
     display: none;
   }
-  .moscowPeople__moscowMan-img_hidden {
-    display: none;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    position: absolute;
-  }
   .moscowMan__icon {
     display: block;
   }

@@ -1,0 +1,32 @@
+---
+import { coupleInLove } from "../../data/portraits";
+---
+
+<section
+  class="coupleInLove"
+  aria-label="photos of couple in love by Elena Panasyuk"
+>
+  <div class="container_portraits">
+    <div class="coupleInLove__wrapper">
+
+      <img
+        src={coupleInLove.first.src}
+        alt={coupleInLove.first.alt}
+        class="coupleInLove__img-1"
+      />
+
+      <img
+        src={coupleInLove.second.src}
+        alt={coupleInLove.second.alt}
+        class="coupleInLove__img-2"
+      />
+
+      <img
+        src={coupleInLove.third.src}
+        alt={coupleInLove.third.alt}
+        class="coupleInLove__img-3"
+      />
+
+    </div>
+  </div>
+</section>

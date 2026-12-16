@@ -39,7 +39,7 @@
 
 .liza__img-black-2 {
   object-fit: cover;
-  width: 60vw;
+  width: 59vw;
 }
 
 @media (max-width: 620px) {
@@ -60,4 +60,7 @@
   .liza__firstPhoto {
     padding: 50px 15px;
   }
+  .liza__img-black-2 {
+  width: 60vw;
+}
 }

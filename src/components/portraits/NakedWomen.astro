@@ -1,0 +1,23 @@
+---
+import { nakedWomen } from "../../data/portraits";
+---
+
+<section class="naked-women">
+
+  <img
+    src={nakedWomen.main.src}
+    alt={nakedWomen.main.alt}
+    class="naked-women__main-img"
+  />
+
+  <svg class="naked-women__icon">
+    <use href="/assets/sprites.svg#plus-icon"></use>
+  </svg>
+
+  <img
+    src={nakedWomen.hidden.src}
+    alt={nakedWomen.hidden.alt}
+    class="naked-women__hidden-img"
+  />
+
+</section>

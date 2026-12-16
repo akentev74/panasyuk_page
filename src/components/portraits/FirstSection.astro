@@ -1,0 +1,29 @@
+---
+import { firstSection } from "../../data/portraits";
+---
+
+<section class="first-section" aria-label="begin section portraits">
+  <div class="container_portraits">
+    <div class="first-section__wrapper">
+
+      <div class="first-section__wrapper-content">
+        <h2 class="first-section__wrapper-title">
+          portraits
+        </h2>
+
+        <img
+          src={firstSection.first.src}
+          alt={firstSection.first.alt}
+          class="first-section__first_portrait"
+        />
+      </div>
+
+      <img
+        src={firstSection.second.src}
+        alt={firstSection.second.alt}
+        class="first-section__second_portrait"
+      />
+
+    </div>
+  </div>
+</section>

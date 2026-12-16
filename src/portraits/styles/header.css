@@ -124,3 +124,19 @@
     gap: 75px;
   }
 }
+
+@media (min-width: 621px) {
+  .header .wrapper-menu_portraits {
+    position: fixed;
+    top: var(--portraits-menu-top, 50px);
+    left: clamp(30px, 6vw, 120px);
+    transform: translateY(-50%);
+    margin: 0;
+    z-index: 1000;
+  }
+}
+
+.wrapper-menu_portraits.is-over-photo {
+  visibility: hidden;
+  pointer-events: none;
+}

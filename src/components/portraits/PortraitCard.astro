@@ -1,0 +1,43 @@
+---
+import type { PortraitCard } from "../../types/portrait";
+
+interface Props {
+  card: PortraitCard;
+}
+
+const { card } = Astro.props;
+---
+
+<div class="portraitsPhoto-cards__card" data-photo-card>
+  <img
+    src={card.mainImage.src}
+    alt={card.mainImage.alt}
+    class="portraitsPhoto-cards__card-img"
+  />
+
+  <img
+    src={card.hiddenImage.src}
+    alt={card.hiddenImage.alt}
+    width={card.hiddenWidth}
+    data-photo-card-image
+    class:list={[
+      "portraitsPhoto-cards__card-img-hidden",
+      { help_width: card.hiddenWidth !== undefined },
+    ]}
+  />
+
+  <svg
+    data-photo-card-toggle
+    role="button"
+    tabindex="0"
+    aria-expanded="false"
+    aria-label="Дополнительная фотография"
+    class:list={[
+      card.reverse
+        ? "portraitsPhoto-cards__icon-reverse"
+        : "portraitsPhoto-cards__icon",
+    ]}
+  >
+    <use href="/assets/sprites.svg#plus-icon"></use>
+  </svg>
+</div>

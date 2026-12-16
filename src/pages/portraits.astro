@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import ContactFooter from "../components/common/ContactFooter.astro";
+import Footer from "../components/common/Footer.astro";
+
+import PortraitHeader from "../components/portraits/PortraitHeader.astro";
+import FirstSection from "../components/portraits/FirstSection.astro";
+import NakedWomen from "../components/portraits/NakedWomen.astro";
+import CoupleInLove from "../components/portraits/CoupleInLove.astro";
+import PhotoCards from "../components/portraits/PhotoCards.astro";
+import SecondBlockPhoto from "../components/portraits/SecondBlockPhoto.astro";
+import MoscowPeople from "../components/portraits/MoscowPeople.astro";
+import SetInForest from "../components/portraits/SetInForest.astro";
+import Studio from "../components/portraits/Studio.astro";
+
+import "../portraits/portraits.css";
+---
+
+<BaseLayout title="Portraits — Elena Panasyuk" lang="ru" showFooter={false}>
+  <PortraitHeader />
+
+  <main>
+    <FirstSection />
+    <NakedWomen />
+    <CoupleInLove />
+    <PhotoCards />
+    <SecondBlockPhoto />
+    <MoscowPeople />
+    <SetInForest />
+    <Studio />
+
+    <ContactFooter />
+    <Footer />
+  </main>
+
+  <script>
+    import "../scripts/pages/portraits.js";
+  </script>
+</BaseLayout>
