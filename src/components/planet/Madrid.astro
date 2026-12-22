@@ -1,38 +1,44 @@
 ---
 import { madrid } from "../../data/planet";
 import PlanetHeading from "./PlanetHeading.astro";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 
 const { title, images, ariaLabel } = madrid;
 ---
 
 <section class="madrid" aria-label={ariaLabel}>
   <div class="container__planet">
-
     <div class="laCoruna__title-img">
       <PlanetHeading title={title} />
 
-      <img
+      <ResponsiveImage
         src={images.main.src}
         alt={images.main.alt}
         class="madrid__main-img"
+        sizes="85vw"
+        loading="lazy"
+        reserveSpace={true}
       />
     </div>
 
     <div class="madrid__wrapper">
-
-      <img
+      <ResponsiveImage
         src={images.left.src}
         alt={images.left.alt}
         class="madrid__left-img"
+        sizes="(max-width: 620px) 65vw, 35vw"
+        loading="lazy"
+        reserveSpace={true}
       />
 
-      <img
+      <ResponsiveImage
         src={images.right.src}
         alt={images.right.alt}
         class="madrid__right-img"
+        sizes="	(max-width: 620px) 55vw, 40vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
-
   </div>
 </section>

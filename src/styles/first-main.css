@@ -230,3 +230,34 @@
     margin-right: 12px;
   }
 }
+
+/* Responsive background */
+
+@media (max-width: 992px) {
+  .first-main {
+    background-image: image-set(
+      url("/assets/responsive/main/back-image.webp.1200w.webp") 1x,
+      url("/assets/img/main/back-image.webp") 2x
+    );
+  }
+}
+
+@media (max-width: 620px) {
+  .first-main {
+    background-image: image-set(
+      url("/assets/responsive/main/back-image.webp.768w.webp") 1x,
+      url("/assets/responsive/main/back-image.webp.1200w.webp") 1.5x,
+      url("/assets/img/main/back-image.webp") 2x
+    );
+  }
+}
+
+@media (max-width: 435px) {
+  .first-main {
+    background-image: image-set(
+      url("/assets/responsive/main/back-image.webp.768w.webp") 1x,
+      url("/assets/responsive/main/back-image.webp.1200w.webp") 1.5x,
+      url("/assets/img/optimized/back-image-mobile.webp") 2x
+    );
+  }
+}

@@ -1,0 +1,1110 @@
+{
+  "/assets/img/about/panasyuk_1.webp": {
+    "width": 1114,
+    "height": 1671,
+    "variants": [
+      {
+        "src": "/assets/responsive/about/panasyuk_1.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/about/panasyuk_1.webp.768w.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/assets/img/about/panasyuk_2.webp": {
+    "width": 975,
+    "height": 1463,
+    "variants": [
+      {
+        "src": "/assets/responsive/about/panasyuk_2.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/about/panasyuk_2.webp.768w.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/assets/img/about/panasyuk_3.webp": {
+    "width": 975,
+    "height": 1463,
+    "variants": []
+  },
+  "/assets/img/about/panasyuk_4.webp": {
+    "width": 1080,
+    "height": 1620,
+    "variants": []
+  },
+  "/assets/img/about/panasyuk_5.webp": {
+    "width": 1624,
+    "height": 1082,
+    "variants": [
+      {
+        "src": "/assets/responsive/about/panasyuk_5.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/about/panasyuk_5.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/about/panasyuk_5.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/contacts/contacts-img.webp": {
+    "width": 1848,
+    "height": 1772,
+    "variants": []
+  },
+  "/assets/img/main/Kologriviy.webp": {
+    "width": 5200,
+    "height": 3774,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/Kologriviy.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/Kologriviy.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/Kologriviy.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/main/Kologriviy.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/main/Kologriviy.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/main/back-image.webp": {
+    "width": 1683,
+    "height": 2100,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/back-image.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/back-image.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/back-image.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/main/hero_2.webp": {
+    "width": 3840,
+    "height": 5760,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/hero_2.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/hero_2.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/hero_2.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/main/hero_2.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/main/hero_2.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/main/manifest.webp": {
+    "width": 1636,
+    "height": 2000,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/manifest.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/manifest.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/manifest.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/main/portfolio.webp": {
+    "width": 5661,
+    "height": 3792,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/portfolio.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/portfolio.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/portfolio.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/main/portfolio.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/main/portfolio.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/main/portfolio_2.webp": {
+    "width": 3000,
+    "height": 2000,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/portfolio_2.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/portfolio_2.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/portfolio_2.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/main/portfolio_2.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/main/portfolio_2.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/main/seeing.webp": {
+    "width": 1756,
+    "height": 1385,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/seeing.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/seeing.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/seeing.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/main/seeing_2.webp": {
+    "width": 2511,
+    "height": 1900,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/seeing_2.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/seeing_2.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/seeing_2.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/main/seeing_2.webp.1920w.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/assets/img/main/show.webp": {
+    "width": 1365,
+    "height": 2000,
+    "variants": [
+      {
+        "src": "/assets/responsive/main/show.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/main/show.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/main/show.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/main/video-poster.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_1.webp": {
+    "width": 880,
+    "height": 1185,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_10.webp": {
+    "width": 1256,
+    "height": 843,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_2.webp": {
+    "width": 790,
+    "height": 1185,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_3.webp": {
+    "width": 491,
+    "height": 719,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_4.webp": {
+    "width": 522,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_5.webp": {
+    "width": 480,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_6.webp": {
+    "width": 1507,
+    "height": 1005,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_7.webp": {
+    "width": 594,
+    "height": 832,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_8.webp": {
+    "width": 808,
+    "height": 1212,
+    "variants": []
+  },
+  "/assets/img/planet/dagestan_9.webp": {
+    "width": 1404,
+    "height": 933,
+    "variants": []
+  },
+  "/assets/img/planet/istanbul_1.webp": {
+    "width": 2593,
+    "height": 1729,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/istanbul_1.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/planet/istanbul_1.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/planet/istanbul_1.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/planet/istanbul_1.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/planet/istanbul_1.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/planet/istanbul_2.webp": {
+    "width": 1871,
+    "height": 1026,
+    "variants": []
+  },
+  "/assets/img/planet/la-coruna_1.webp": {
+    "width": 1018,
+    "height": 679,
+    "variants": []
+  },
+  "/assets/img/planet/la-coruna_2.webp": {
+    "width": 814,
+    "height": 1221,
+    "variants": []
+  },
+  "/assets/img/planet/la-coruna_3.webp": {
+    "width": 836,
+    "height": 1180,
+    "variants": []
+  },
+  "/assets/img/planet/lisbon_1.webp": {
+    "width": 1502,
+    "height": 1000,
+    "variants": []
+  },
+  "/assets/img/planet/lisbon_2.webp": {
+    "width": 1502,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/lisbon_2.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_2.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_2.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/planet/lisbon_3.webp": {
+    "width": 1960,
+    "height": 1307,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/lisbon_3.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_3.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_3.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_3.webp.1920w.webp",
+        "width": 1920
+      }
+    ]
+  },
+  "/assets/img/planet/lisbon_4.webp": {
+    "width": 774,
+    "height": 1036,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/lisbon_4.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/planet/lisbon_4.webp.768w.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/assets/img/planet/lisbon_5.webp": {
+    "width": 556,
+    "height": 834,
+    "variants": []
+  },
+  "/assets/img/planet/madrid_1.webp": {
+    "width": 1480,
+    "height": 987,
+    "variants": []
+  },
+  "/assets/img/planet/madrid_2.webp": {
+    "width": 814,
+    "height": 542,
+    "variants": []
+  },
+  "/assets/img/planet/madrid_3.webp": {
+    "width": 960,
+    "height": 640,
+    "variants": []
+  },
+  "/assets/img/planet/old_1.webp": {
+    "width": 602,
+    "height": 898,
+    "variants": []
+  },
+  "/assets/img/planet/old_2.webp": {
+    "width": 600,
+    "height": 901,
+    "variants": []
+  },
+  "/assets/img/planet/old_3.webp": {
+    "width": 634,
+    "height": 899,
+    "variants": []
+  },
+  "/assets/img/planet/porto_1.webp": {
+    "width": 1206,
+    "height": 804,
+    "variants": []
+  },
+  "/assets/img/planet/porto_2.webp": {
+    "width": 750,
+    "height": 1125,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/porto_2.webp.480w.webp",
+        "width": 480
+      }
+    ]
+  },
+  "/assets/img/planet/porto_3.webp": {
+    "width": 902,
+    "height": 1125,
+    "variants": []
+  },
+  "/assets/img/planet/porto_4.webp": {
+    "width": 1088,
+    "height": 736,
+    "variants": [
+      {
+        "src": "/assets/responsive/planet/porto_4.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/planet/porto_4.webp.768w.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/assets/img/portraits/MoscowMan_1.webp": {
+    "width": 514,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/MoscowMan_2.webp": {
+    "width": 523,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/MoscowMan_3.webp": {
+    "width": 537,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/antohaMC_1.webp": {
+    "width": 576,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/antohaMC_2.webp": {
+    "width": 1080,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/antohaMC_3.webp": {
+    "width": 576,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/bay_1.webp": {
+    "width": 960,
+    "height": 664,
+    "variants": []
+  },
+  "/assets/img/portraits/bay_2.webp": {
+    "width": 1630,
+    "height": 1034,
+    "variants": []
+  },
+  "/assets/img/portraits/bigMan_1.webp": {
+    "width": 1104,
+    "height": 736,
+    "variants": []
+  },
+  "/assets/img/portraits/bigMan_2.webp": {
+    "width": 654,
+    "height": 818,
+    "variants": []
+  },
+  "/assets/img/portraits/bigMan_3.webp": {
+    "width": 1108,
+    "height": 742,
+    "variants": []
+  },
+  "/assets/img/portraits/bogdan.webp": {
+    "width": 606,
+    "height": 806,
+    "variants": []
+  },
+  "/assets/img/portraits/bogdan_2.webp": {
+    "width": 596,
+    "height": 805,
+    "variants": []
+  },
+  "/assets/img/portraits/bogdan_hidden.webp": {
+    "width": 3071,
+    "height": 2065,
+    "variants": [
+      {
+        "src": "/assets/responsive/portraits/bogdan_hidden.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/portraits/bogdan_hidden.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/portraits/bogdan_hidden.webp.1200w.webp",
+        "width": 1200
+      },
+      {
+        "src": "/assets/responsive/portraits/bogdan_hidden.webp.1920w.webp",
+        "width": 1920
+      },
+      {
+        "src": "/assets/responsive/portraits/bogdan_hidden.webp.2560w.webp",
+        "width": 2560
+      }
+    ]
+  },
+  "/assets/img/portraits/coupleInLove_1.webp": {
+    "width": 748,
+    "height": 935,
+    "variants": []
+  },
+  "/assets/img/portraits/coupleInLove_2.webp": {
+    "width": 358,
+    "height": 448,
+    "variants": []
+  },
+  "/assets/img/portraits/coupleInLove_3.webp": {
+    "width": 576,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/couple_hidden.webp": {
+    "width": 739,
+    "height": 1092,
+    "variants": []
+  },
+  "/assets/img/portraits/couple_portrait.webp": {
+    "width": 562,
+    "height": 734,
+    "variants": []
+  },
+  "/assets/img/portraits/crazyMan.webp": {
+    "width": 530,
+    "height": 766,
+    "variants": []
+  },
+  "/assets/img/portraits/crazyMan_hidden.webp": {
+    "width": 394,
+    "height": 582,
+    "variants": []
+  },
+  "/assets/img/portraits/danceWomen.webp": {
+    "width": 538,
+    "height": 766,
+    "variants": []
+  },
+  "/assets/img/portraits/danceWomen_hidden.webp": {
+    "width": 390,
+    "height": 550,
+    "variants": []
+  },
+  "/assets/img/portraits/eleonora_hidden.webp": {
+    "width": 394,
+    "height": 572,
+    "variants": []
+  },
+  "/assets/img/portraits/eleonora_portrait.webp": {
+    "width": 530,
+    "height": 734,
+    "variants": []
+  },
+  "/assets/img/portraits/emotionMan.webp": {
+    "width": 562,
+    "height": 766,
+    "variants": []
+  },
+  "/assets/img/portraits/emotionMan_hidden.webp": {
+    "width": 426,
+    "height": 570,
+    "variants": []
+  },
+  "/assets/img/portraits/first_portrait.webp": {
+    "width": 566,
+    "height": 757,
+    "variants": []
+  },
+  "/assets/img/portraits/forestWomen_1.webp": {
+    "width": 744,
+    "height": 1024,
+    "variants": []
+  },
+  "/assets/img/portraits/forestWomen_2.webp": {
+    "width": 726,
+    "height": 1023,
+    "variants": []
+  },
+  "/assets/img/portraits/ladyInTights_1.webp": {
+    "width": 756,
+    "height": 945,
+    "variants": []
+  },
+  "/assets/img/portraits/photo-cards_main.webp": {
+    "width": 1378,
+    "height": 1168,
+    "variants": [
+      {
+        "src": "/assets/responsive/portraits/photo-cards_main.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/portraits/photo-cards_main.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/portraits/photo-cards_main.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/portraits/photoMan_1.webp": {
+    "width": 656,
+    "height": 889,
+    "variants": []
+  },
+  "/assets/img/portraits/photoMan_2.webp": {
+    "width": 648,
+    "height": 886,
+    "variants": []
+  },
+  "/assets/img/portraits/plasticGirl_1.webp": {
+    "width": 498,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/plasticGirl_2.webp": {
+    "width": 542,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/plasticGirl_3.webp": {
+    "width": 518,
+    "height": 720,
+    "variants": []
+  },
+  "/assets/img/portraits/portraits_3.webp": {
+    "width": 1280,
+    "height": 901,
+    "variants": []
+  },
+  "/assets/img/portraits/portraits_4.webp": {
+    "width": 1078,
+    "height": 765,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-boy.webp": {
+    "width": 534,
+    "height": 721,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-boy_hidden.webp": {
+    "width": 430,
+    "height": 545,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-girl.webp": {
+    "width": 538,
+    "height": 721,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-girl_hidden.webp": {
+    "width": 398,
+    "height": 581,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-women.webp": {
+    "width": 564,
+    "height": 719,
+    "variants": []
+  },
+  "/assets/img/portraits/pretty-women_hidden.webp": {
+    "width": 438,
+    "height": 551,
+    "variants": []
+  },
+  "/assets/img/portraits/prettyMan_hidden.webp": {
+    "width": 412,
+    "height": 574,
+    "variants": []
+  },
+  "/assets/img/portraits/prettyMan_portrait.webp": {
+    "width": 538,
+    "height": 734,
+    "variants": []
+  },
+  "/assets/img/portraits/second_portrait.webp": {
+    "width": 1160,
+    "height": 1480,
+    "variants": [
+      {
+        "src": "/assets/responsive/portraits/second_portrait.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/portraits/second_portrait.webp.768w.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/assets/img/portraits/sexyGirl_1.webp": {
+    "width": 1312,
+    "height": 868,
+    "variants": []
+  },
+  "/assets/img/portraits/sexyGirl_2.webp": {
+    "width": 894,
+    "height": 1095,
+    "variants": []
+  },
+  "/assets/img/portraits/sexyGirl_3.webp": {
+    "width": 724,
+    "height": 974,
+    "variants": []
+  },
+  "/assets/img/portraits/sexyGirl_4.webp": {
+    "width": 736,
+    "height": 974,
+    "variants": []
+  },
+  "/assets/img/portraits/studioTsenev_1.webp": {
+    "width": 729,
+    "height": 1039,
+    "variants": []
+  },
+  "/assets/img/portraits/studioTsenev_2.webp": {
+    "width": 766,
+    "height": 991,
+    "variants": []
+  },
+  "/assets/img/portraits/tsenevRiver_1.webp": {
+    "width": 1058,
+    "height": 1283,
+    "variants": []
+  },
+  "/assets/img/portraits/tsenevRiver_2.webp": {
+    "width": 518,
+    "height": 711,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_1.webp": {
+    "width": 454,
+    "height": 587,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_2.png": {
+    "width": 446,
+    "height": 587,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_2.webp": {
+    "width": 448,
+    "height": 589,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_3.webp": {
+    "width": 428,
+    "height": 590,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_4.webp": {
+    "width": 428,
+    "height": 590,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_5.webp": {
+    "width": 456,
+    "height": 594,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_6.webp": {
+    "width": 448,
+    "height": 597,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_7.webp": {
+    "width": 428,
+    "height": 597,
+    "variants": []
+  },
+  "/assets/img/projects/artdecor_8.webp": {
+    "width": 430,
+    "height": 596,
+    "variants": []
+  },
+  "/assets/img/projects/choice_1.webp": {
+    "width": 1192,
+    "height": 1383,
+    "variants": []
+  },
+  "/assets/img/projects/choice_2.webp": {
+    "width": 332,
+    "height": 415,
+    "variants": []
+  },
+  "/assets/img/projects/choice_3.webp": {
+    "width": 332,
+    "height": 415,
+    "variants": []
+  },
+  "/assets/img/projects/choice_4.webp": {
+    "width": 332,
+    "height": 415,
+    "variants": []
+  },
+  "/assets/img/projects/flowers_1.webp": {
+    "width": 1024,
+    "height": 696,
+    "variants": []
+  },
+  "/assets/img/projects/flowers_2.webp": {
+    "width": 884,
+    "height": 614,
+    "variants": []
+  },
+  "/assets/img/projects/flowers_3.webp": {
+    "width": 842,
+    "height": 544,
+    "variants": []
+  },
+  "/assets/img/projects/flowers_4.webp": {
+    "width": 1036,
+    "height": 738,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_1.webp": {
+    "width": 610,
+    "height": 876,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_2.webp": {
+    "width": 960,
+    "height": 640,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_3.webp": {
+    "width": 358,
+    "height": 473,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_4.webp": {
+    "width": 540,
+    "height": 719,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_5.webp": {
+    "width": 588,
+    "height": 839,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_6.webp": {
+    "width": 604,
+    "height": 839,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_7.webp": {
+    "width": 518,
+    "height": 777,
+    "variants": []
+  },
+  "/assets/img/projects/kidIt_8.webp": {
+    "width": 960,
+    "height": 663,
+    "variants": []
+  },
+  "/assets/img/projects/liza_1.webp": {
+    "width": 808,
+    "height": 750,
+    "variants": []
+  },
+  "/assets/img/projects/liza_2.webp": {
+    "width": 438,
+    "height": 613,
+    "variants": []
+  },
+  "/assets/img/projects/liza_3.webp": {
+    "width": 820,
+    "height": 1081,
+    "variants": []
+  },
+  "/assets/img/projects/liza_4.webp": {
+    "width": 1242,
+    "height": 937,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka-video-poster.webp": {
+    "width": 960,
+    "height": 540,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_1.webp": {
+    "width": 638,
+    "height": 902,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_2.webp": {
+    "width": 718,
+    "height": 901,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_3.webp": {
+    "width": 960,
+    "height": 679,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_4.webp": {
+    "width": 960,
+    "height": 679,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_5.webp": {
+    "width": 960,
+    "height": 679,
+    "variants": []
+  },
+  "/assets/img/projects/sobaka_6.webp": {
+    "width": 960,
+    "height": 679,
+    "variants": []
+  },
+  "/assets/img/projects/twinPeaks_1.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": [
+      {
+        "src": "/assets/responsive/projects/twinPeaks_1.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_1.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_1.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/projects/twinPeaks_2.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": []
+  },
+  "/assets/img/projects/twinPeaks_3.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": [
+      {
+        "src": "/assets/responsive/projects/twinPeaks_3.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_3.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_3.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/projects/twinPeaks_4.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": [
+      {
+        "src": "/assets/responsive/projects/twinPeaks_4.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_4.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_4.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/projects/twinPeaks_5.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": [
+      {
+        "src": "/assets/responsive/projects/twinPeaks_5.webp.480w.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_5.webp.768w.webp",
+        "width": 768
+      },
+      {
+        "src": "/assets/responsive/projects/twinPeaks_5.webp.1200w.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "/assets/img/projects/twinPeaks_6.webp": {
+    "width": 1733,
+    "height": 1238,
+    "variants": []
+  },
+  "/assets/img/projects/voron_1.webp": {
+    "width": 534,
+    "height": 790,
+    "variants": []
+  },
+  "/assets/img/projects/voron_2.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": []
+  },
+  "/assets/img/projects/yuga_1.webp": {
+    "width": 904,
+    "height": 508,
+    "variants": []
+  },
+  "/assets/img/projects/yuga_2.webp": {
+    "width": 912,
+    "height": 513,
+    "variants": []
+  },
+  "/assets/img/projects/yuga_3.webp": {
+    "width": 472,
+    "height": 315,
+    "variants": []
+  },
+  "/assets/img/projects/yuga_4.webp": {
+    "width": 772,
+    "height": 434,
+    "variants": []
+  },
+  "/assets/img/projects/yuga_5.webp": {
+    "width": 536,
+    "height": 302,
+    "variants": []
+  }
+}

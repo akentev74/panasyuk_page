@@ -1,32 +1,38 @@
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+---
+
 <div class="bio__wrapper-tool bio__wrapper-prof">
-          <div class="bio__wrapper-main__text">
-            <h2 class="bio__wrapper-main__text__1-block prof-text">
-              <span class="text-ru">
-                Я уважаю труд и творчество, и люблю, когда эти ребята идут рука
-                об руку.
-              </span>
-              <span class="text-en">
-                I respect activity and creativity, and I love it when these guys
-                go hand in hand.
-              </span>
-            </h2>
-            <h2 class="bio__wrapper-main__text__1-block prof-text">
-              <span class="text-ru">
-                Поэтому отслеживаю все этапы съёмочного процесса и работаю с
-                профессионалами своего дела, давая и им свободу в проявлении.
-              </span>
-              <span class="text-en">
-                That's why I track all stages of the shooting process and work
-                with professionals in their field, giving them the freedom to
-                express themselves.
-              </span>
-            </h2>
-          </div>
-          <div class="bio__wrapper-tool__wrapper-img">
-            <img
-              src="/assets/img/about/panasyuk_5.webp"
-              class="prof-img"
-              alt="5 photo of Elena Panasyuk"
-            />
-          </div>
-        </div>
+  <div class="bio__wrapper-main__text">
+    <h2 class="bio__wrapper-main__text__1-block prof-text">
+      <span class="text-ru">
+        Я уважаю труд и творчество, и люблю, когда эти ребята идут рука об руку.
+      </span>
+      <span class="text-en">
+        I respect activity and creativity, and I love it when these guys go hand
+        in hand.
+      </span>
+    </h2>
+    <h2 class="bio__wrapper-main__text__1-block prof-text">
+      <span class="text-ru">
+        Поэтому отслеживаю все этапы съёмочного процесса и работаю с
+        профессионалами своего дела, давая и им свободу в проявлении.
+      </span>
+      <span class="text-en">
+        That's why I track all stages of the shooting process and work with
+        professionals in their field, giving them the freedom to express
+        themselves.
+      </span>
+    </h2>
+  </div>
+  <div class="bio__wrapper-tool__wrapper-img">
+    <ResponsiveImage
+      src="/assets/img/about/panasyuk_5.webp"
+      class="prof-img"
+      alt="5 photo of Elena Panasyuk"
+      sizes="(max-width: 620px) 85vw, 50vw"
+      loading="lazy"
+      reserveSpace={true}
+    />
+  </div>
+</div>

@@ -1,40 +1,45 @@
 ---
 import { laCoruna } from "../../data/planet";
 import PlanetHeading from "./PlanetHeading.astro";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 const { title, images, ariaLabel } = laCoruna;
 ---
 
 <section class="laCoruna" aria-label={ariaLabel}>
   <div class="container__planet">
     <div class="laCoruna__wrapper">
-
       <div class="laCoruna__left-wrapper">
-
         <div class="laCoruna__title-img">
           <PlanetHeading title={title} />
 
-          <img
+          <ResponsiveImage
             src={images.first.src}
             alt={images.first.alt}
             class="laCoruna__first-wrapper__img"
+            sizes="50vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         </div>
 
-        <img
+        <ResponsiveImage
           src={images.down.src}
           alt={images.down.alt}
           class="laCoruna__img-down"
+          sizes="(max-width: 620px) 60vw, 50vw"
+          loading="lazy"
+          reserveSpace={true}
         />
-
       </div>
 
-      <img
+      <ResponsiveImage
         src={images.right.src}
         alt={images.right.alt}
         class="laCoruna__img-right"
+        sizes="35vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
   </div>
 </section>

@@ -96,7 +96,6 @@ function initPlanetPage() {
       },
     },
 
-    ,
     // Madrid и Porto: одинаковые анимации прозрачности
     ...[".madrid__main-img", ".porto__main-img"].map((targetSelector) => ({
       targetSelector,

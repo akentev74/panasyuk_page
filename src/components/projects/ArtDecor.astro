@@ -1,6 +1,6 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
@@ -36,27 +36,31 @@ for (let i = 0; i < project.images.length; i += 4) {
       class="artDecor__wrapper-img"
       aria-label={`${rowIndex + 1} row of photos ${project.title} by Elena Panasyuk`}
     >
-      {row.map((image, imageIndex) => (
+      {row.map((image, imageIndex) =>
         rowIndex === 0 && imageIndex === 0 ? (
           <div class="artDecor__wrapper-img-1__firstImg">
-            <h1 class="artDecor__title">
-              {project.title}
-            </h1>
+            <h1 class="artDecor__title">{project.title}</h1>
 
-            <img
+            <ResponsiveImage
               src={image.src}
               alt={image.alt}
               class="artDecor__img"
+              sizes="	(max-width: 649px) 40vw, (max-width: 992px) 45vw, 100vw"
+              loading="eager"
+              reserveSpace={true}
             />
           </div>
         ) : (
-          <img
+          <ResponsiveImage
             src={image.src}
             alt={image.alt}
             class="artDecor__img"
+            sizes="	(max-width: 649px) 40vw, (max-width: 992px) 45vw, 100vw"
+            loading="lazy"
+            reserveSpace={true}
           />
-        )
-      ))}
+        ),
+      )}
     </div>
   ))}
 </section>

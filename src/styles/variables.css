@@ -7,7 +7,7 @@
   --fade-opacity: 0;
   /* Typography */
 
-  --font-heading: "Jost", sans-serif;
+  --font-heading: "Jost Variable", sans-serif;
   --font-body: "Helvetica", "Arial", sans-serif;
   --font-navigation: var(--font-heading);
   --font-signature: var(--font-heading);

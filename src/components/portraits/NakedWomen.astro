@@ -1,23 +1,32 @@
 ---
 import { nakedWomen } from "../../data/portraits";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 ---
 
 <section class="naked-women">
-
-  <img
+  <ResponsiveImage
     src={nakedWomen.main.src}
     alt={nakedWomen.main.alt}
     class="naked-women__main-img"
+    sizes="100vw"
+    loading="lazy"
+    reserveSpace={true}
   />
 
   <svg class="naked-women__icon">
     <use href="/assets/sprites.svg#plus-icon"></use>
   </svg>
 
-  <img
+  <ResponsiveImage
     src={nakedWomen.hidden.src}
     alt={nakedWomen.hidden.alt}
     class="naked-women__hidden-img"
+    sizes="
+  (max-width: 768px) 430px,
+  (max-width: 992px) 590px,
+  (max-width: 1440px) 720px,
+  50vw
+"
+    loading="eager"
   />
-
 </section>

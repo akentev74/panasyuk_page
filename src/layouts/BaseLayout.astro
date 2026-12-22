@@ -1,6 +1,8 @@
 ---
 import Menu from "../components/common/Menu.astro";
 import Footer from "../components/common/Footer.astro";
+import "@fontsource-variable/jost";
+import "@fontsource-variable/jost/wght-italic.css";
 
 interface Props {
   title?: string;
@@ -29,13 +31,6 @@ const {
 
     {description && <meta name="description" content={description} />}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
   </head>
 
   <body>

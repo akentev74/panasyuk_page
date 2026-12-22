@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "media:generate": "node scripts/media/generate-responsive-images.mjs"
   },
   "repository": {
     "type": "git",
@@ -22,6 +23,8 @@
   },
   "homepage": "https://github.com/akentev74/panasyuk_page#readme",
   "dependencies": {
-    "astro": "^7.4.14"
+    "@fontsource-variable/jost": "^5.3.1",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
   }
 }

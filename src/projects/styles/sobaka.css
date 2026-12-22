@@ -13,6 +13,7 @@
 .sobaka__img {
   object-fit: cover;
   height: 45vw;
+  width: auto;
 }
 
 .sobaka__wraper-eleonora {
@@ -30,6 +31,7 @@
 }
 .sobaka__img-interview {
   width: 45vw;
+  height: auto;
 }
 
 @media (max-width: 992px) {

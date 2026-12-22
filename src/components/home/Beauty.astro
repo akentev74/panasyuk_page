@@ -1,3 +1,6 @@
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+---
 <section class="beauty" aria-label="text about beauty section">
   <div class="container">
     <div class="beauty__wrapper">
@@ -5,10 +8,11 @@
         Красота — это не только про внешнее.
       </h2>
 
-      <img
+      <ResponsiveImage
         src="/assets/img/main/Kologriviy.webp"
         class="beauty__img"
         alt="actor Nikita Kologriviy by Elena Panasyuk"
+        reserveSpace={true}
       />
     </div>
   </div>

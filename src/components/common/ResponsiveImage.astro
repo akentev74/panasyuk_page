@@ -1,0 +1,76 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import imageManifest from "../../data/responsive-images.json";
+
+interface ImageMetadata {
+  width: number;
+  height: number;
+  variants: {
+    src: string;
+    width: number;
+  }[];
+}
+
+interface Props extends Omit<
+  HTMLAttributes<"img">,
+  "src" | "alt" | "srcset"
+> {
+  src: string;
+  alt: string;
+  reserveSpace?: boolean;
+}
+
+const {
+  src,
+  alt,
+  sizes = "100vw",
+  loading = "eager",
+  decoding = "async",
+  reserveSpace = false,
+  width,
+  height,
+  ...attributes
+} = Astro.props;
+
+const manifest = imageManifest as Record<string, ImageMetadata>;
+
+const metadata = manifest[src];
+
+const candidates = metadata?.variants.length
+  ? [
+      ...metadata.variants,
+      {
+        src,
+        width: metadata.width,
+      },
+    ]
+  : [];
+
+const srcset = candidates.length
+  ? candidates
+      .map((image) => `${image.src} ${image.width}w`)
+      .join(", ")
+  : undefined;
+
+const imageWidth = width ??
+  (reserveSpace && height == null
+    ? metadata?.width
+    : undefined);
+
+const imageHeight = height ??
+  (reserveSpace && width == null
+    ? metadata?.height
+    : undefined);
+---
+
+<img
+  {...attributes}
+  src={src}
+  alt={alt}
+  srcset={srcset}
+  sizes={srcset ? sizes : undefined}
+  loading={loading}
+  decoding={decoding}
+  width={imageWidth}
+  height={imageHeight}
+/>

@@ -1,5 +1,6 @@
 ---
 import type { PortraitCard } from "../../types/portrait";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 
 interface Props {
   card: PortraitCard;
@@ -9,13 +10,15 @@ const { card } = Astro.props;
 ---
 
 <div class="portraitsPhoto-cards__card" data-photo-card>
-  <img
+  <ResponsiveImage
     src={card.mainImage.src}
     alt={card.mainImage.alt}
     class="portraitsPhoto-cards__card-img"
+    sizes="(max-width: 620px) 83vw, 100vw"
+    loading="eager"
   />
 
-  <img
+  <ResponsiveImage
     src={card.hiddenImage.src}
     alt={card.hiddenImage.alt}
     width={card.hiddenWidth}
@@ -24,6 +27,12 @@ const { card } = Astro.props;
       "portraitsPhoto-cards__card-img-hidden",
       { help_width: card.hiddenWidth !== undefined },
     ]}
+    sizes={
+      card.hiddenWidth !== undefined
+        ? "(max-width: 620px) 63vw, (max-width: 1200px) 26vw, 100vw"
+        : "100vw"
+    }
+    loading="eager"
   />
 
   <svg

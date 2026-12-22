@@ -21,6 +21,7 @@
 
 .yuga__left-img {
   height: 25vw;
+  width: auto;
   object-fit: cover;
 }
 
@@ -45,11 +46,13 @@
 
 .yuga__right-img {
   width: 25vw;
+  height: auto;
   object-fit: cover;
 }
 
 .yuga__right-img-middle {
   width: 35vw;
+  height: auto;
   object-fit: cover;
 }
 

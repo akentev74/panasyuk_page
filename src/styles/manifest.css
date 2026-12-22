@@ -216,3 +216,44 @@
     height: 488px;
   }
 }
+
+/* Responsive background */
+
+.manifest__photo {
+  background-image: image-set(
+    url("/assets/responsive/main/manifest.webp.1200w.webp") 1x,
+    url("/assets/img/main/manifest.webp") 2x
+  );
+}
+
+@media (max-width: 1200px) {
+  .manifest__photo {
+    background-image: image-set(
+      url("/assets/responsive/main/manifest.webp.768w.webp") 1x,
+      url("/assets/responsive/main/manifest.webp.1200w.webp") 1.5x,
+      url("/assets/img/main/manifest.webp") 2x
+    );
+  }
+}
+
+@media (min-width: 672px) and (max-width: 833px) {
+  .manifest__photo {
+    background-image: image-set(
+      url("/assets/responsive/main/manifest.webp.480w.webp") 1x,
+      url("/assets/responsive/main/manifest.webp.768w.webp") 1.5x,
+      url("/assets/responsive/main/manifest.webp.1200w.webp") 2x,
+      url("/assets/img/main/manifest.webp") 3x
+    );
+  }
+}
+
+@media (max-width: 420px) {
+  .manifest__photo {
+    background-image: image-set(
+      url("/assets/responsive/main/manifest.webp.480w.webp") 1x,
+      url("/assets/responsive/main/manifest.webp.768w.webp") 1.5x,
+      url("/assets/responsive/main/manifest.webp.1200w.webp") 2x,
+      url("/assets/img/main/manifest.webp") 3x
+    );
+  }
+}

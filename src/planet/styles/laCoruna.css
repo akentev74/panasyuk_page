@@ -25,11 +25,13 @@
 
 .laCoruna__first-wrapper__img {
   width: 40vw;
+  height: auto;
   object-fit: cover;
 }
 
 .laCoruna__img-down {
   width: 50vw;
+  height: auto;
   object-fit: cover;
   opacity: 0.3;
 }
@@ -42,6 +44,7 @@
 .laCoruna__img-right {
   margin-top: 3%;
   width: 35vw;
+  height: auto;
   object-fit: cover;
   transition: opacity 0.1s linear;
 }

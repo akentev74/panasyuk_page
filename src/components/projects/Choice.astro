@@ -1,50 +1,45 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
 
 const { project } = Astro.props;
 
-const main = project.images.find(
-  (image) => image.role === "main"
-);
+const main = project.images.find((image) => image.role === "main");
 
-const portraits = project.images.filter(
-  (image) => image.role === "portrait"
-);
+const portraits = project.images.filter((image) => image.role === "portrait");
 ---
 
-<section
-  class="choice"
-  aria-label="photo-set of Choice by Elena Panasyuk"
->
+<section class="choice" aria-label="photo-set of Choice by Elena Panasyuk">
   <div class="choice__wrapper">
-
     <div class="choice__firstPhoto">
-      <h1 class="artDecor__title">
-        {project.title}
-      </h1>
+      <h1 class="artDecor__title">{project.title}</h1>
 
       {main && (
-        <img
+        <ResponsiveImage
           src={main.src}
           alt={main.alt}
           class="choice__img"
+          sizes="	(max-width: 620px) 90vw, 55vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       )}
     </div>
 
     <div class="choice__wrapper-right">
       {portraits.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="choice__portrait"
+          sizes="100vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
-
   </div>
 </section>

@@ -1,6 +1,6 @@
 ---
 import { moscowPeople } from "../../data/portraits";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 const { ironMan, sexyLady, moscowMan } = moscowPeople;
 ---
 
@@ -11,18 +11,26 @@ const { ironMan, sexyLady, moscowMan } = moscowPeople;
       aria-label="photo-block of Big Man"
     >
       <div class="moscowPeople__wrapper-ironMan-left" data-image-swap>
-        <img
+        <ResponsiveImage
           src={ironMan.main.src}
           alt={ironMan.main.alt}
           class="moscowPeople__ironMan-img-1"
           data-image-swap-first
+          sizes="
+(max-width: 620px) 85vw, 50vw
+"
+          loading="eager"
         />
 
-        <img
+        <ResponsiveImage
           src={ironMan.hidden.src}
           alt={ironMan.hidden.alt}
           class="moscowPeople__ironMan-img-3"
           data-image-swap-second
+          sizes="
+(max-width: 620px) 85vw, 50vw
+"
+          loading="eager"
         />
 
         <svg
@@ -37,10 +45,14 @@ const { ironMan, sexyLady, moscowMan } = moscowPeople;
         </svg>
       </div>
 
-      <img
+      <ResponsiveImage
         src={ironMan.secondary.src}
         alt={ironMan.secondary.alt}
         class="moscowPeople__ironMan-img-2"
+        sizes="
+(max-width: 620px) 85vw, (max-width: 992px) 45vw, 50vw
+"
+        loading="eager"
       />
     </div>
 
@@ -49,10 +61,13 @@ const { ironMan, sexyLady, moscowMan } = moscowPeople;
       aria-label="photo-block of sexy lady"
     >
       {sexyLady.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="moscowPeople__sexyLady-img"
+          sizes="	(max-width: 620px) 85vw, (max-width: 992px) 40vw, 45vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
@@ -61,22 +76,28 @@ const { ironMan, sexyLady, moscowMan } = moscowPeople;
       class="moscowPeople__wrapper-moscowMan"
       aria-label="photo-block of moscow Man"
     >
-      <img
+      <ResponsiveImage
         src={moscowMan.hidden.src}
         alt={moscowMan.hidden.alt}
         class="moscowPeople__moscowMan-img moscowPeople__moscowMan-img_hidden"
+        sizes="100vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={moscowMan.main.src}
         alt={moscowMan.main.alt}
         class="moscowPeople__moscowMan-img moscowPeople__moscowMan-img_2"
+        sizes="100vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={moscowMan.secondary.src}
         alt={moscowMan.secondary.alt}
         class="moscowPeople__moscowMan-img"
+        sizes="(max-width: 620px) 85vw, 30vw"
+        loading="eager"
       />
 
       <svg class="portraitsPhoto-cards__icon moscowMan__icon">

@@ -48,10 +48,11 @@ export const sobaka: PhotoProject = {
     })),
   ],
 
-  video: {
-    src: "/assets/video/panasyuk x sobaka.perm.mp4",
-    type: "video/mp4",
-  },
+video: {
+  src: "/assets/video/panasyuk x sobaka.perm.mp4",
+  type: "video/mp4",
+  poster: "/assets/img/projects/sobaka-video-poster.webp",
+},
 };
 
 export const liza: PhotoProject = {

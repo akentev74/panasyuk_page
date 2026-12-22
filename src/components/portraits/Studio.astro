@@ -1,32 +1,38 @@
 ---
 import { studio } from "../../data/portraits";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 const { main, girlTights, plasticGirl, studioTsenev } = studio;
 ---
 
 <section class="studio">
   <div class="container_portraits">
-
-    <img
+    <ResponsiveImage
       src={main.src}
       alt={main.alt}
       class="studio_main-img"
+      sizes="75vw"
+      loading="lazy"
+      reserveSpace={true}
     />
 
     <div
       class="studio__wrapper-girl-tights"
       aria-label="photo-set of girl in tights"
     >
-      <img
+      <ResponsiveImage
         src={girlTights.hidden.src}
         alt={girlTights.hidden.alt}
         class="studio__wrapper-girl-tights-img-left moscowPeople__moscowMan-img_hidden"
+        sizes="(max-width: 620px) 85vw, 45vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={girlTights.main.src}
         alt={girlTights.main.alt}
         class="studio__wrapper-girl-tights-img-right"
+        sizes="(max-width: 620px) 85vw, 45vw"
+        loading="eager"
       />
 
       <svg class="portraitsPhoto-cards__icon girl-tights__icon">
@@ -39,10 +45,13 @@ const { main, girlTights, plasticGirl, studioTsenev } = studio;
       aria-label="photo-set of plastic girl"
     >
       {plasticGirl.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="studio__wrapper-plasticGirl-img"
+          sizes="	(max-width: 620px) 85vw, 27vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
@@ -51,18 +60,21 @@ const { main, girlTights, plasticGirl, studioTsenev } = studio;
       class="studio__wrapper-studioTsenev"
       aria-label="photo-set of girl in tights"
     >
-      <img
+      <ResponsiveImage
         src={studioTsenev.left.src}
         alt={studioTsenev.left.alt}
         class="studio__wrapper-studioTsenev-img-left"
+        sizes="	(max-width: 620px) 85vw, 45vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={studioTsenev.right.src}
         alt={studioTsenev.right.alt}
         class="studio__wrapper-studioTsenev-img-right"
+        sizes="	(max-width: 620px) 85vw, 45vw"
+        loading="eager"
       />
     </div>
-
   </div>
 </section>

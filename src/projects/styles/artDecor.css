@@ -12,6 +12,7 @@
 .artDecor__img {
   object-fit: cover;
   height: 31vw;
+  width: auto;
   position: relative;
   cursor: pointer;
   transition: transform 0.3s ease;

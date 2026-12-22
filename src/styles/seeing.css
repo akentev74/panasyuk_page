@@ -11,6 +11,7 @@
 
 .seeing__img {
   width: 100%;
+  height: auto;
   object-fit: cover;
   opacity: 0.4;
   z-index: 5;

@@ -20,6 +20,7 @@
 }
 .bio__wrapper-main__img {
   height: 45vw;
+  width: auto;
   object-fit: cover;
   opacity: 0.7;
   transition: opacity 0.1s linear;
@@ -82,6 +83,7 @@
 }
 .tool-img {
   height: 40vw;
+  width: auto;
   object-fit: cover;
 }
 
@@ -94,6 +96,7 @@
 }
 .bio__wrapper-deep__img {
   width: 30vw;
+  height: auto;
   object-fit: cover;
 }
 
@@ -106,6 +109,7 @@
 }
 .prof-img {
   width: 50vw;
+  height: auto;
   object-fit: cover;
 }
 

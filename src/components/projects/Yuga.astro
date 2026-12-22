@@ -1,75 +1,78 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
 
 const { project } = Astro.props;
 
-const leftImages = project.images.filter(
-  (image) => image.role === "left"
-);
+const leftImages = project.images.filter((image) => image.role === "left");
 
-const rightTitle = project.images.find(
-  (image) => image.role === "right-title"
-);
+const rightTitle = project.images.find((image) => image.role === "right-title");
 
 const rightMiddle = project.images.find(
-  (image) => image.role === "right-middle"
+  (image) => image.role === "right-middle",
 );
 
 const rightMobile = project.images.find(
-  (image) => image.role === "right-mobile"
+  (image) => image.role === "right-mobile",
 );
 ---
 
 <section class="yuga" aria-label="photo-set Yuga by Elena Panasyuk">
   <div class="container-projects">
     <div class="yuga__wrapper">
-
       <div class="yuga__left-wrapper">
         {leftImages.map((image) => (
-          <img
+          <ResponsiveImage
             src={image.src}
             alt={image.alt}
             class="yuga__left-img"
+            sizes="	(max-width: 620px) 75vw, (max-width: 992px) 45vw, 100vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         ))}
       </div>
 
       <div class="yuga__right-wrapper">
-
         <div class="yuga__title-photo">
-          <h1 class="artDecor__title yuga__title">
-            {project.title}
-          </h1>
+          <h1 class="artDecor__title yuga__title">{project.title}</h1>
 
           {rightTitle && (
-            <img
+            <ResponsiveImage
               src={rightTitle.src}
               alt={rightTitle.alt}
               class="yuga__right-img"
+              sizes="(max-width: 620px) 65vw, (max-width: 992px) 45vw, 25vw"
+              loading="lazy"
+              reserveSpace={true}
             />
           )}
         </div>
 
         {rightMiddle && (
-          <img
+          <ResponsiveImage
             src={rightMiddle.src}
             alt={rightMiddle.alt}
             class="yuga__right-img-middle"
+            sizes="(max-width: 620px) 50vw, (max-width: 992px) 40vw, 35vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         )}
 
         {rightMobile && (
-          <img
+          <ResponsiveImage
             src={rightMobile.src}
             alt={rightMobile.alt}
             class="yuga__right-img yuga__mobile"
+            sizes="100vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         )}
-
       </div>
     </div>
   </div>

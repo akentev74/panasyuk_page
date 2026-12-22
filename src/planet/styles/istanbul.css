@@ -21,6 +21,7 @@
 
 .istanbul__main-img {
   width: 40vw;
+  height: auto;
   object-fit: cover;
   z-index: 5;
 }
@@ -29,6 +30,7 @@
   z-index: 2;
   position: absolute;
   width: 60vw;
+  height: auto;
   top: 28vw;
   left: -10vw;
   transform: scale(1);

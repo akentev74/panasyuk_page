@@ -1,96 +1,108 @@
 ---
 import { dagestan } from "../../data/planet";
 import PlanetHeading from "./PlanetHeading.astro";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 
 const { title, images, ariaLabel } = dagestan;
 ---
 
 <section class="dagestan" aria-label={ariaLabel}>
   <div class="container__planet">
-
     <div class="dagestan__first-wrapper">
-
       <div class="dagestan__title-img">
-
         <PlanetHeading title={title} />
 
-        <img
+        <ResponsiveImage
           src={images.main.src}
           alt={images.main.alt}
           class="dagestan__first-wrapper__img"
+          sizes="(max-width: 620px) 75vw, 100vw"
+          loading="eager"
         />
-
       </div>
 
-      <img
+      <ResponsiveImage
         src={images.small.src}
         alt={images.small.alt}
         class="dagestan__first-wrapper__img-little"
+        sizes="(max-width: 620px) 75vw, 100vw"
+        loading="eager"
       />
-
     </div>
 
     <div class="dagestan__women-wrapper">
-
       <div class="dagestan__women-block">
         {images.womenLeft.map((image) => (
-          <img
+          <ResponsiveImage
             src={image.src}
             alt={image.alt}
             class="dagestan__women-wrapper__img"
+            sizes="	(max-width: 620px) 45vw, 100vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         ))}
       </div>
 
-      <img
+      <ResponsiveImage
         src={images.womenRight.src}
         alt={images.womenRight.alt}
         class="dagestan__women-wrapper__img"
+        sizes="	(max-width: 620px) 45vw, 100vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
 
-    <img
+    <ResponsiveImage
       src={images.womenMain.src}
       alt={images.womenMain.alt}
       class="dagestan__women-wrapper__img-main"
+      sizes="100vw"
+      loading="lazy"
+      reserveSpace={true}
     />
 
     <div class="dagestan__hourse-block">
-
-      <img
+      <ResponsiveImage
         src={images.horse.src}
         alt={images.horse.alt}
         class="dagestan__hourse-block__img"
+        sizes="	(max-width: 620px) 80vw, 30vw"
+        loading="lazy"
+        reserveSpace={true}
       />
 
-      <img
+      <ResponsiveImage
         src={images.horseMain.src}
         alt={images.horseMain.alt}
         class="dagestan__hourse-block__img-main"
+        sizes="100vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
 
     <div class="dagestan__plane-block">
-
-      <img
+      <ResponsiveImage
         src={images.plane.src}
         alt={images.plane.alt}
         class="dagestan__hourse-plane__img"
+        sizes="60vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
 
     <div class="dagestan__field-block">
-
-      <img
+      <ResponsiveImage
         src={images.field.src}
         alt={images.field.alt}
         class="dagestan__field-block__img"
+        sizes="60vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
-
   </div>
 </section>

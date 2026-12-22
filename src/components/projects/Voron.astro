@@ -1,6 +1,6 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
@@ -16,13 +16,29 @@ const secondary = project.images.find((image) => image.role === "secondary");
   <div class="container-projects">
     <div class="voron__wrapper">
       <div class="voron__right-img">
-        {main && <img src={main.src} alt={main.alt} class="voron__main-img" />}
+        {main && (
+          <ResponsiveImage
+            src={main.src}
+            alt={main.alt}
+            class="voron__main-img"
+            sizes="70vw"
+            loading="eager"
+            reserveSpace={false}
+          />
+        )}
 
         <div class="voron__title-img">
           <h1 class="artDecor__title voron__title">{project.title}</h1>
 
           {secondary && (
-            <img src={secondary.src} alt={secondary.alt} class="voron__img" />
+            <ResponsiveImage
+              src={secondary.src}
+              alt={secondary.alt}
+              class="voron__img"
+              sizes="27vw"
+              loading="eager"
+              reserveSpace={false}
+            />
           )}
         </div>
       </div>

@@ -1,15 +1,14 @@
+---
+import VideoPlayer from "../common/VideoPlayer.astro";
+---
+
 <section class="video-section" aria-label="main video">
   <div class="container">
     <div class="video-section__wrapper">
-      <video
-        controls
-        muted
-        playsinline
-        preload="metadata"
-        class="main__video-mp4"
-      >
-        <source src="/assets/video/main.mp4" type="video/mp4" />
-      </video>
+      <VideoPlayer
+        src="/assets/video/main.mp4"
+        poster="/assets/img/main/video-poster.webp"
+      />
     </div>
   </div>
 </section>

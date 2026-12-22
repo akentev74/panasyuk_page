@@ -45,6 +45,7 @@
 .kidIt__img-left {
   width: 33vw;
   object-fit: cover;
+  height: auto;
 }
 
 .kidIt__right-part {
@@ -77,6 +78,7 @@
 .kidIt__img-right {
   width: 50vw;
   object-fit: cover;
+  height: auto;
 }
 .kidIt__right-part-outside {
   position: absolute;
@@ -89,10 +91,12 @@
 }
 .kidIt__img-outside {
   width: 20vw;
+  height: auto;
   object-fit: cover;
 }
 .kidIt__img-outside2 {
   width: 25vw;
+  height: auto;
   object-fit: cover;
 }
 .kidIt__secondPart {
@@ -101,6 +105,7 @@
 }
 .kidIt__secondPart__img {
   width: 30vw;
+  height: auto;
   object-fit: cover;
 }
 .kidIt__thirdPart {
@@ -113,11 +118,13 @@
 .kidIt__thirdPart__img {
   align-self: start;
   width: 25vw;
+  height: auto;
   object-fit: cover;
 }
 .kidIt__thirdPart__img2 {
   align-self: end;
   width: 50vw;
+  height: auto;
   object-fit: cover;
 }
 

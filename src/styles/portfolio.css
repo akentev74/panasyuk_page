@@ -134,3 +134,32 @@
     align-items: center;
   }
 }
+
+/* Responsive background */
+
+.portfolio__background {
+  background-image: image-set(
+    url("/assets/responsive/main/portfolio.webp.1920w.webp") 1x,
+    url("/assets/responsive/main/portfolio.webp.2560w.webp") 1.5x,
+    url("/assets/img/main/portfolio.webp") 2x
+  );
+}
+
+@media (max-width: 630px) {
+  .portfolio__background {
+    background-image: image-set(
+      url("/assets/img/optimized/portfolio-mobile-680.webp") 1x,
+      url("/assets/img/optimized/portfolio-mobile-1360.webp") 2x,
+      url("/assets/img/optimized/portfolio-mobile-1980.webp") 3x
+    );
+  }
+}
+
+@media (min-width: 1921px) {
+  .portfolio__background {
+    background-image: image-set(
+      url("/assets/responsive/main/portfolio.webp.2560w.webp") 1x,
+      url("/assets/img/main/portfolio.webp") 2x
+    );
+  }
+}

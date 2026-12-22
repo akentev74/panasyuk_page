@@ -1,135 +1,140 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
 
 const { project } = Astro.props;
 
-const main = project.images.find(
-  (image) => image.role === "main"
-);
+const main = project.images.find((image) => image.role === "main");
 
-const secondary = project.images.find(
-  (image) => image.role === "secondary"
-);
+const secondary = project.images.find((image) => image.role === "secondary");
 
 const outsideFirst = project.images.find(
-  (image) => image.role === "outside-first"
+  (image) => image.role === "outside-first",
 );
 
 const outsideSecond = project.images.find(
-  (image) => image.role === "outside-second"
+  (image) => image.role === "outside-second",
 );
 
 const secondPart = project.images.filter(
-  (image) => image.role === "second-part"
+  (image) => image.role === "second-part",
 );
 
 const thirdPartMain = project.images.find(
-  (image) => image.role === "third-part-main"
+  (image) => image.role === "third-part-main",
 );
 
 const thirdPartSecondary = project.images.find(
-  (image) => image.role === "third-part-secondary"
+  (image) => image.role === "third-part-secondary",
 );
 ---
 
 <section class="kidIt" aria-label="photo-set KidIt by Elena Panasyuk">
   <div class="container-projects">
     <div class="kidIt__wrapper">
-
       <div class="kidIt__left-part">
         <div class="kidIt__left-part__title">
-
-          <h1 class="artDecor__title">
-            {project.title}
-          </h1>
+          <h1 class="artDecor__title">{project.title}</h1>
 
           {project.description && (
             <svg class="kidIt-icon">
               <use href="/assets/sprites.svg#plus-icon"></use>
             </svg>
           )}
-
         </div>
 
         {main && (
-          <img
+          <ResponsiveImage
             src={main.src}
             alt={main.alt}
             class="kidIt__img-left"
+            sizes="(max-width: 620px) 75vw, 33vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         )}
       </div>
 
       <div class="kidIt__right-part">
-
         {project.description && (
-          <h2 class="kidIt__text">
-            {project.description}
-          </h2>
+          <h2 class="kidIt__text">{project.description}</h2>
         )}
 
         {secondary && (
-          <img
+          <ResponsiveImage
             src={secondary.src}
             alt={secondary.alt}
             class="kidIt__img-right"
+            sizes="(max-width: 620px) 65vw, 50vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         )}
 
         <div class="kidIt__right-part-outside">
-
           {outsideFirst && (
-            <img
+            <ResponsiveImage
               src={outsideFirst.src}
               alt={outsideFirst.alt}
               class="kidIt__img-outside"
+              sizes="(max-width: 620px) 33vw, 20vw"
+              loading="lazy"
+              reserveSpace={true}
             />
           )}
 
           {outsideSecond && (
-            <img
+            <ResponsiveImage
               src={outsideSecond.src}
               alt={outsideSecond.alt}
               class="kidIt__img-outside2"
+              sizes="(max-width: 620px) 30vw, 25vw"
+              loading="lazy"
+              reserveSpace={true}
             />
           )}
-
         </div>
       </div>
     </div>
 
     <div class="kidIt__secondPart">
       {secondPart.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="kidIt__secondPart__img"
+          sizes="(max-width: 620px) 35vw, 30vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
 
     <div class="kidIt__thirdPart">
-
       {thirdPartMain && (
-        <img
+        <ResponsiveImage
           src={thirdPartMain.src}
           alt={thirdPartMain.alt}
           class="kidIt__thirdPart__img"
+          sizes="	(max-width: 620px) 50vw, 25vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       )}
 
       {thirdPartSecondary && (
-        <img
+        <ResponsiveImage
           src={thirdPartSecondary.src}
           alt={thirdPartSecondary.alt}
           class="kidIt__thirdPart__img2"
+          sizes="(max-width: 620px) 75vw, 50vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       )}
-
     </div>
   </div>
 </section>

@@ -1,39 +1,44 @@
-  <div class="bio__wrapper-deep">
-          <img
-            src="/assets/img/about/panasyuk_4.webp"
-            class="bio__wrapper-deep__img"
-            alt="4 photo of lady by Elena Panasyuk"
-          />
-          <div class="bio__wrapper-main__text">
-            <h2 class="bio__wrapper-main__text__1-block deep-text">
-              <span class="text-ru">
-                Это глубоко погружающий, интимный процесс, который требует
-                бережного отношения.
-                <br />
-              </span>
-              <span class="text-en">
-                This is a deeply immersive, intimate process that requires
-                careful handling.
-                <br />
-              </span>
-              <span class="text-ru">
-                И мне важно, чтобы съёмка стала ярким воспоминанием для моего
-                героя.
-                <br />
-              </span>
-              <span class="text-en">
-                It is important to me that the shoot becomes a vivid memory for
-                my hero.
-                <br />
-              </span>
-              <span class="text-ru">
-                Для этого я и команда, которую я собираю, окружаем героя заботой
-                с самого начала подготовки.
-              </span>
-              <span class="text-en">
-                That is why me and the team I assemble surround the person with
-                care from the very beginning of preparation.
-              </span>
-            </h2>
-          </div>
-        </div>
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+---
+
+<div class="bio__wrapper-deep">
+  <ResponsiveImage
+    src="/assets/img/about/panasyuk_4.webp"
+    class="bio__wrapper-deep__img"
+    alt="4 photo of lady by Elena Panasyuk"
+    sizes="(max-width: 620px) 75vw, 30vw"
+    loading="lazy"
+    reserveSpace={true}
+  />
+  <div class="bio__wrapper-main__text">
+    <h2 class="bio__wrapper-main__text__1-block deep-text">
+      <span class="text-ru">
+        Это глубоко погружающий, интимный процесс, который требует бережного
+        отношения.
+        <br />
+      </span>
+      <span class="text-en">
+        This is a deeply immersive, intimate process that requires careful
+        handling.
+        <br />
+      </span>
+      <span class="text-ru">
+        И мне важно, чтобы съёмка стала ярким воспоминанием для моего героя.
+        <br />
+      </span>
+      <span class="text-en">
+        It is important to me that the shoot becomes a vivid memory for my hero.
+        <br />
+      </span>
+      <span class="text-ru">
+        Для этого я и команда, которую я собираю, окружаем героя заботой с
+        самого начала подготовки.
+      </span>
+      <span class="text-en">
+        That is why me and the team I assemble surround the person with care
+        from the very beginning of preparation.
+      </span>
+    </h2>
+  </div>
+</div>

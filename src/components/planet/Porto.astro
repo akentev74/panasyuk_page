@@ -1,40 +1,48 @@
 ---
 import { porto } from "../../data/planet";
 import PlanetHeading from "./PlanetHeading.astro";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 
 const { title, images, ariaLabel } = porto;
 ---
 
 <section class="porto" aria-label={ariaLabel}>
   <div class="container__planet">
-
     <div class="porto__wrapper-title">
       <PlanetHeading title={title} />
 
-      <img
+      <ResponsiveImage
         src={images.main.src}
         alt={images.main.alt}
         class="porto__main-img"
+        sizes="65vw"
+        loading="lazy"
+        reserveSpace={true}
       />
     </div>
 
     <div class="porto__wrapper">
       {images.pair.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="porto__img"
+          sizes="100vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
 
     <div class="porto__wrapper-end">
-      <img
+      <ResponsiveImage
         src={images.last.src}
         alt={images.last.alt}
         class="porto__last-img"
+        sizes="65vw"
+        loading="lazy"
+        reserveSpace={true}
       />
     </div>
-
   </div>
 </section>

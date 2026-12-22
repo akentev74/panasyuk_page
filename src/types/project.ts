@@ -45,3 +45,8 @@ export interface PhotoProject {
   images: ProjectImage[];
   video?: ProjectVideo;
 }
+export interface ProjectVideo {
+  src: string;
+  type: string;
+  poster?: string;
+}

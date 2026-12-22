@@ -1,5 +1,6 @@
 ---
 import { coupleInLove } from "../../data/portraits";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 ---
 
 <section
@@ -8,25 +9,42 @@ import { coupleInLove } from "../../data/portraits";
 >
   <div class="container_portraits">
     <div class="coupleInLove__wrapper">
-
-      <img
+      <ResponsiveImage
         src={coupleInLove.first.src}
         alt={coupleInLove.first.alt}
         class="coupleInLove__img-1"
+        loading="eager"
+        sizes="
+  (max-width: 620px) calc(100vw - 30px),
+  (max-width: 992px) 40vw,
+  35vw
+"
       />
 
-      <img
+      <ResponsiveImage
         src={coupleInLove.second.src}
         alt={coupleInLove.second.alt}
         class="coupleInLove__img-2"
+        loading="eager"
+        sizes="
+  (max-width: 388px) calc(100vw - 30px),
+  (max-width: 620px) 358px,
+  (max-width: 992px) 20vw,
+  15vw
+"
       />
 
-      <img
+      <ResponsiveImage
         src={coupleInLove.third.src}
         alt={coupleInLove.third.alt}
         class="coupleInLove__img-3"
+        loading="eager"
+        sizes="
+  (max-width: 620px) calc(100vw - 30px),
+  (max-width: 992px) 30vw,
+  25vw
+"
       />
-
     </div>
   </div>
 </section>

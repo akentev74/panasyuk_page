@@ -1,52 +1,60 @@
 ---
 import { secondBlockPhoto } from "../../data/portraits";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 const { bay, antohaMC, photoMan } = secondBlockPhoto;
 ---
 
-<section
-  class="secondBlockPhoto"
-  aria-label="second block with portraits"
->
+<section class="secondBlockPhoto" aria-label="second block with portraits">
   <div class="container_portraits">
-
     <div class="secondBlockPhoto__wrapper-bay">
-      <img
+      <ResponsiveImage
         src={bay.first.src}
         alt={bay.first.alt}
         class="secondBlockPhoto__bay-img"
+        sizes="	(max-width: 620px) 85vw, 80vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={bay.second.src}
         alt={bay.second.alt}
         class="secondBlockPhoto__bay-img-2"
+        sizes="(max-width: 620px) 75vw, 50vw"
+        loading="eager"
       />
     </div>
 
     <div class="secondBlockPhoto__wrapper-antohaMC">
-      <img
+      <ResponsiveImage
         src={antohaMC.first.src}
         alt={antohaMC.first.alt}
         class="secondBlockPhoto__antohaMC-img"
+        sizes="(max-width: 620px) 75vw, 60vw"
+        loading="lazy"
+        reserveSpace={true}
       />
 
-      <img
+      <ResponsiveImage
         src={antohaMC.second.src}
         alt={antohaMC.second.alt}
         class="secondBlockPhoto__antohaMC-img-2"
+        sizes="(max-width: 620px) 75vw, 60vw"
+        loading="lazy"
+        reserveSpace={true}
       />
     </div>
 
     <div class="secondBlockPhoto__wrapper-photoMan">
       {photoMan.map((image) => (
-        <img
+        <ResponsiveImage
           src={image.src}
           alt={image.alt}
           class="secondBlockPhoto__photoMan-img"
+          sizes="(max-width: 620px) 75vw, 40vw"
+          loading="lazy"
+          reserveSpace={true}
         />
       ))}
     </div>
-
   </div>
 </section>

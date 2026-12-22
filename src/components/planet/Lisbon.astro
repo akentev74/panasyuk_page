@@ -1,54 +1,62 @@
 ---
 import { lisbon } from "../../data/planet";
 import PlanetHeading from "./PlanetHeading.astro";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 
 const { title, images, ariaLabel } = lisbon;
 ---
 
 <section class="lisbon" aria-label={ariaLabel}>
   <div class="container__planet">
-
     <div class="lisbon__wrapper-title">
       <PlanetHeading title={title} />
 
       <div class="lisbon__img-wrapper">
-
-        <img
+        <ResponsiveImage
           src={images.main.src}
           alt={images.main.alt}
           class="lisbon__main-img"
+          sizes="75vw"
+          loading="eager"
         />
 
-        <img
+        <ResponsiveImage
           src={images.bw.src}
           alt={images.bw.alt}
           class="lisbon__main-img-bw"
+          sizes="75vw"
+          loading="eager"
         />
-
       </div>
     </div>
 
-    <img
+    <ResponsiveImage
       src={images.scale.src}
       alt={images.scale.alt}
       class="lisbon__main-img-scale"
+      sizes="98vw"
+      loading="lazy"
+      reserveSpace={true}
     />
 
     <div class="lisbon__wrapper">
-
-      <img
+      <ResponsiveImage
         src={images.left.src}
         alt={images.left.alt}
         class="lisbon__wrapper__img"
+        sizes="100vw"
+        loading="lazy"
+        reserveSpace={true}
       />
 
-      <img
+      <ResponsiveImage
         src={images.right.src}
         alt={images.right.alt}
         class="lisbon__wrapper__img-right"
+        sizes="100vw"
+        loading="lazy"
+        reserveSpace={true}
       />
-
     </div>
-
   </div>
 </section>

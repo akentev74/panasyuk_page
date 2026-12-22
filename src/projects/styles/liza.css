@@ -18,12 +18,14 @@
 .liza__img {
   object-fit: cover;
   width: 40vw;
+  height: auto;
 }
 
 .liza__img2 {
   object-fit: cover;
   height: 25vw;
-}
+  width: auto;
+  }
 
 .liza__wrapper-black {
   width: 100%;
@@ -35,11 +37,13 @@
 .liza__img-black {
   object-fit: cover;
   height: 53vw;
+  width: auto;
 }
 
 .liza__img-black-2 {
   object-fit: cover;
   width: 59vw;
+  height: auto;
 }
 
 @media (max-width: 620px) {

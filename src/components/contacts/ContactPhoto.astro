@@ -1,11 +1,16 @@
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+---
+
 <div class="contacts-section__left">
-  <img
+  <ResponsiveImage
     src="/assets/img/contacts/contacts-img.webp"
     class="contacts-section__left-img"
     alt="photo of Elena Panasyuk"
+    sizes="(max-width: 1260px) 100vw, 50vw"
+    loading="eager"
+    fetchpriority="high"
   />
 
-  <h2 class="contacts-section__left-title">
-    contacts
-  </h2>
+  <h2 class="contacts-section__left-title">contacts</h2>
 </div>

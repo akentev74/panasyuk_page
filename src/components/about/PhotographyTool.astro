@@ -1,3 +1,7 @@
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+
+---
 <div class="bio__wrapper-tool">
   <div class="bio__wrapper-main__text">
     <h2 class="bio__wrapper-main__text__1-block tool-text">
@@ -53,15 +57,21 @@
     </h2>
   </div>
   <div class="bio__wrapper-tool__wrapper-img">
-    <img
+    <ResponsiveImage
       src="/assets/img/about/panasyuk_2.webp"
       class="tool-img"
       alt="2 photo of Elena Panasyuk"
+      sizes="100vw"
+      loading="lazy"
+      reserveSpace={true}
     />
-    <img
+    <ResponsiveImage
       src="/assets/img/about/panasyuk_3.webp"
       class="tool-img"
       alt="3 photo of Elena Panasyuk"
+      sizes="100vw"
+      loading="lazy"
+      reserveSpace={true}
     />
   </div>
 </div>

@@ -1,0 +1,24 @@
+---
+interface Props {
+  src: string;
+  type?: string;
+  poster?: string;
+}
+
+const {
+  src,
+  type = "video/mp4",
+  poster,
+} = Astro.props;
+---
+
+<video
+  controls
+  muted
+  playsinline
+  preload="none"
+  poster={poster}
+  class="main__video-mp4"
+>
+  <source src={src} type={type} />
+</video>

@@ -53,6 +53,7 @@
 .lisbon__main-img-scale {
   margin: 0 auto;
   width: 85vw;
+  height: auto;
   object-fit: cover;
   scale: 1;
   padding: 50px 15px;
@@ -67,10 +68,12 @@
 }
 .lisbon__wrapper__img {
   height: 50vw;
+  width: auto;
   object-fit: cover;
 }
 .lisbon__wrapper__img-right {
   height: 40vw;
+  width: auto;
   object-fit: cover;
 }
 

@@ -1,6 +1,6 @@
 ---
 import type { PhotoProject, ProjectImage } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
@@ -14,15 +14,9 @@ for (let i = 0; i < project.images.length; i += 2) {
 }
 ---
 
-<section
-  class="flowers"
-  aria-label="photo-set Love Flowers by Elena Panasyuk"
->
+<section class="flowers" aria-label="photo-set Love Flowers by Elena Panasyuk">
   <div class="container-projects">
-
-    <h1 class="artDecor__title flowers__title">
-      {project.title}
-    </h1>
+    <h1 class="artDecor__title flowers__title">{project.title}</h1>
 
     {rows.map((row, rowIndex) => (
       <div
@@ -30,7 +24,7 @@ for (let i = 0; i < project.images.length; i += 2) {
         aria-label={`${rowIndex + 1} row of photo Love flowers`}
       >
         {row.map((image, imageIndex) => (
-          <img
+          <ResponsiveImage
             src={image.src}
             alt={image.alt}
             class={
@@ -38,10 +32,12 @@ for (let i = 0; i < project.images.length; i += 2) {
                 ? "flowers__img-big"
                 : "flowers__img-little"
             }
+            sizes="(max-width: 620px) 90vw, (max-width: 768px) 50vw, 45vw"
+            loading="lazy"
+            reserveSpace={true}
           />
         ))}
       </div>
     ))}
-
   </div>
 </section>

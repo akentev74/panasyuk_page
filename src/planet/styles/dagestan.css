@@ -28,12 +28,14 @@
 
 .dagestan__first-wrapper__img {
   height: 50vw;
+  width: auto;
   object-fit: cover;
 }
 
 .dagestan__first-wrapper__img-little {
   align-self: end;
   height: 30vw;
+  width: auto;
   object-fit: cover;
 }
 
@@ -55,11 +57,13 @@
 
 .dagestan__women-wrapper__img {
   height: 33vw;
+  width: auto;
   object-fit: cover;
 }
 
 .dagestan__women-wrapper__img-main {
   height: 45vw;
+  width: auto;
   object-fit: cover;
   position: relative;
   z-index: 1;
@@ -87,12 +91,14 @@
     width 0.7s cubic-bezier(0.33, 1, 0.68, 1);
   will-change: transform, width; */
   width: 15vw;
+  height: auto;
   object-fit: cover;
   transform-origin: center;
   transition: transform 0.1s linear;
 }
 .dagestan__hourse-block__img-main {
   height: 50vw;
+  width: auto;
   object-fit: cover;
 }
 
@@ -103,6 +109,7 @@
 }
 .dagestan__hourse-plane__img {
   width: 60vw;
+  height: auto;
   object-fit: cover;
 }
 .dagestan__field-block {
@@ -112,6 +119,7 @@
 }
 .dagestan__field-block__img {
   width: 60vw;
+  height: auto;
   object-fit: cover;
 }
 

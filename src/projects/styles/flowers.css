@@ -13,10 +13,12 @@
 .flowers__img-big {
   width: 45vw;
   object-fit: cover;
+  height: auto;
 }
 
 .flowers__img-little {
   height: 25vw;
+  width: auto;
   object-fit: cover;
 }
 

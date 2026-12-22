@@ -3,9 +3,6 @@
   height: auto;
 }
 
-.container__planet {
-}
-
 .porto__wrapper-title {
   display: flex;
   flex-direction: column;
@@ -14,11 +11,10 @@
   max-width: 70vw;
   margin: 0 auto;
 }
-.artDecor__title {
-}
 
 .porto__main-img {
   width: 65vw;
+  height: auto;
   object-fit: cover;
 }
 .porto__wrapper {
@@ -30,6 +26,7 @@
 }
 .porto__img {
   height: 55vw;
+  width: auto;
   object-fit: cover;
 }
 .porto__wrapper-end {
@@ -38,6 +35,7 @@
 }
 .porto__last-img {
   width: 65vw;
+  height: auto;
   object-fit: cover;
   padding: 0 115px 0 0;
 }

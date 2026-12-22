@@ -1,17 +1,17 @@
 ---
 import { oldPhotos } from "../../data/planet";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 ---
 
-<section
-  class="old"
-  aria-label="photo-set of old person by Elena Panasyuk"
->
+<section class="old" aria-label="photo-set of old person by Elena Panasyuk">
   <div class="old__wrapper">
     {oldPhotos.map((image) => (
-      <img
+      <ResponsiveImage
         src={image.src}
         alt={image.alt}
         class="old__img"
+        sizes="(max-width: 620px) 75vw, 100vw"
+        loading="eager"
       />
     ))}
   </div>

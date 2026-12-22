@@ -1,8 +1,15 @@
+---
+import ResponsiveImage from "../common/ResponsiveImage.astro";
+---
+
 <div class="bio__wrapper-main">
-  <img
+  <ResponsiveImage
     src="/assets/img/about/panasyuk_1.webp"
     class="bio__wrapper-main__img"
     alt="1 photo of Elena Panasyuk"
+    sizes="(max-width: 620px) 75vw, 100vw"
+    loading="eager"
+    reserveSpace={true}
   />
   <div class="bio__wrapper-main__text">
     <h2 class="bio__wrapper-main__text__1-block">

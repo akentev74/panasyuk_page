@@ -1,29 +1,37 @@
 ---
 import { firstSection } from "../../data/portraits";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 ---
 
 <section class="first-section" aria-label="begin section portraits">
   <div class="container_portraits">
     <div class="first-section__wrapper">
-
       <div class="first-section__wrapper-content">
-        <h2 class="first-section__wrapper-title">
-          portraits
-        </h2>
+        <h2 class="first-section__wrapper-title">portraits</h2>
 
-        <img
+        <ResponsiveImage
           src={firstSection.first.src}
           alt={firstSection.first.alt}
           class="first-section__first_portrait"
+          loading="eager"
+          sizes="100vw"
         />
       </div>
 
-      <img
+      <ResponsiveImage
         src={firstSection.second.src}
         alt={firstSection.second.alt}
         class="first-section__second_portrait"
+        loading="eager"
+        sizes="
+  (max-width: 470px) calc(100vw - 30px),
+  (max-width: 768px) 440px,
+  (max-width: 992px) 540px,
+  (max-width: 1200px) 680px,
+  (max-width: 1440px) 900px,
+  1100px
+"
       />
-
     </div>
   </div>
 </section>

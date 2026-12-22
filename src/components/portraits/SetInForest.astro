@@ -1,54 +1,53 @@
 ---
 import { setInForest } from "../../data/portraits";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 const { river, forest } = setInForest;
 ---
 
-<section
-  class="setInForest"
-  aria-label="photoset in forest by Elena Panasyuk"
->
+<section class="setInForest" aria-label="photoset in forest by Elena Panasyuk">
   <div class="container_portraits">
-
     <div class="setInForest__wrapper-river">
-
-      <img
+      <ResponsiveImage
         src={river.hidden.src}
         alt={river.hidden.alt}
         class="setInForest__wrapper-river-img-1 moscowPeople__moscowMan-img_hidden"
+        sizes="(max-width: 620px) 85vw, 60vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={river.main.src}
         alt={river.main.alt}
         class="setInForest__wrapper-river-img-2"
+        sizes="(max-width: 620px) 85vw, 100vw"
+        loading="eager"
       />
 
       <svg class="portraitsPhoto-cards__icon tsenevRiver__icon">
         <use href="/assets/sprites.svg#plus-icon"></use>
       </svg>
-
     </div>
 
     <div class="setInForest__wrapper-forest">
-
-      <img
+      <ResponsiveImage
         src={forest.hidden.src}
         alt={forest.hidden.alt}
         class="setInForest__wrapper-forest-img moscowPeople__moscowMan-img_hidden"
+        sizes="100vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={forest.main.src}
         alt={forest.main.alt}
         class="setInForest__wrapper-forest-img"
+        sizes="	(max-width: 620px) 85vw, 35vw"
+        loading="eager"
       />
 
       <svg class="portraitsPhoto-cards__icon forestWomen__icon">
         <use href="/assets/sprites.svg#plus-icon"></use>
       </svg>
-
     </div>
-
   </div>
 </section>

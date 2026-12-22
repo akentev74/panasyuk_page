@@ -2,6 +2,7 @@
 import PortraitCard from "./PortraitCard.astro";
 
 import { photoCardsMain, portraitRows, bogdan } from "../../data/portraits";
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 ---
 
 <section
@@ -9,10 +10,18 @@ import { photoCardsMain, portraitRows, bogdan } from "../../data/portraits";
   aria-label="block of photo by Elena Panasyuk"
 >
   <div class="container_portraits">
-    <img
+    <ResponsiveImage
       src={photoCardsMain.src}
       alt={photoCardsMain.alt}
       class="photo-cards__main-img"
+      sizes="
+  (max-width: 620px) 95vw,
+  (max-width: 1200px) 100vw,
+  (max-width: 1440px) 1178px,
+  1378px
+"
+      loading="lazy"
+      reserveSpace={true}
     />
 
     {portraitRows.map((row) => (
@@ -28,10 +37,12 @@ import { photoCardsMain, portraitRows, bogdan } from "../../data/portraits";
       aria-label="fourth row of photo"
       data-photo-card
     >
-      <img
+      <ResponsiveImage
         src={bogdan.firstImage.src}
         alt={bogdan.firstImage.alt}
         class="portraitsPhoto-cards__card-imgFourth"
+        sizes="(max-width: 620px) 97vw, 100vw"
+        loading="eager"
       />
 
       <svg
@@ -45,17 +56,25 @@ import { photoCardsMain, portraitRows, bogdan } from "../../data/portraits";
         <use href="/assets/sprites.svg#plus-icon"></use>
       </svg>
 
-      <img
+      <ResponsiveImage
         src={bogdan.secondImage.src}
         alt={bogdan.secondImage.alt}
         class="portraitsPhoto-cards__card-imgFourth"
+        sizes="100vw"
+        loading="eager"
       />
 
-      <img
+      <ResponsiveImage
         src={bogdan.hiddenImage.src}
         alt={bogdan.hiddenImage.alt}
         class="portraitsPhoto-cards__card-img-hiddenFourth"
         data-photo-card-image
+        sizes="
+  (max-width: 1200px) 95vw,
+  (max-width: 1440px) 85vw,
+  50vw
+"
+        loading="eager"
       />
     </div>
   </div>

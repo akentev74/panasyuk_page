@@ -1,6 +1,6 @@
 ---
 import type { PhotoProject } from "../../types/project";
-
+import ResponsiveImage from "../common/ResponsiveImage.astro";
 interface Props {
   project: PhotoProject;
 }
@@ -8,28 +8,24 @@ interface Props {
 const { project } = Astro.props;
 ---
 
-<section
-  class="twinPeaks"
-  aria-label="photo-set Twin Peaks by Elena Panasyuk"
->
+<section class="twinPeaks" aria-label="photo-set Twin Peaks by Elena Panasyuk">
   <div class="container-projects">
-
-    <h1 class="artDecor__title twinPeaks__title">
-      {project.title}
-    </h1>
+    <h1 class="artDecor__title twinPeaks__title">{project.title}</h1>
 
     <div class="twinPeaks__wrapper-main">
-
       <svg class="twinPeaks__icon-left">
         <use href="/assets/sprites.svg#left-arrow-icon"></use>
       </svg>
 
       <div class="twinPeaks__wrapper">
         {project.images.map((image) => (
-          <img
+          <ResponsiveImage
             src={image.src}
             alt={image.alt}
             class="twinPeaks__img"
+            sizes="75vw"
+            loading="lazy"
+            reserveSpace={false}
           />
         ))}
       </div>
@@ -37,7 +33,6 @@ const { project } = Astro.props;
       <svg class="twinPeaks__icon-right">
         <use href="/assets/sprites.svg#right-arrow-icon"></use>
       </svg>
-
     </div>
   </div>
 </section>
